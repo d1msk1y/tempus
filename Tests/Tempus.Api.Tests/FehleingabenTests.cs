@@ -11,6 +11,10 @@ public class FehleingabenTests(TempusUmgebung umgebung)
 {
     const string Tag = "2026-11-21";
 
+    // Platzhalter in den Testdaten: wird beim Ausführen durch das Datum von morgen ersetzt,
+    // damit der Test auch nach 2026 noch einen Tag in der Zukunft prüft.
+    const string Morgen = "MORGEN";
+
     async Task<(TempusClient Client, int Projekt, string Vorher)> VorbereitenAsync()
     {
         var client = await umgebung.AlsAsync(Rolle.Fehleingabe);
@@ -24,7 +28,7 @@ public class FehleingabenTests(TempusUmgebung umgebung)
     [Theory]
     [InlineData(Tag, "09:00", "11:00", 0, "Dieser Zeitraum überschneidet sich mit einer Buchung.")]           // Überschneidung
     [InlineData(Tag, "07:00", "12:00", 0, "Dieser Zeitraum überschneidet sich mit einer Buchung.")]           // umschliesst Referenz
-    [InlineData("2026-12-31", "08:00", "09:00", 0, "Arbeitstag liegt ausserhalb des zulässigen Zeitraums.")]  // Zukunft
+    [InlineData(Morgen, "08:00", "09:00", 0, "Arbeitstag liegt ausserhalb des zulässigen Zeitraums.")]        // Zukunft
     [InlineData("2026-09-30", "08:00", "09:00", 0, "Arbeitstag liegt ausserhalb des zulässigen Zeitraums.")]  // vor Eintritt
     [InlineData("2026-02-30", "08:00", "09:00", 0, "Bitte ein gültiges Datum zwischen 2000 und 2099 wählen.")]
     [InlineData("21.11.2026", "08:00", "09:00", 0, "Bitte ein gültiges Datum zwischen 2000 und 2099 wählen.")]
@@ -37,6 +41,7 @@ public class FehleingabenTests(TempusUmgebung umgebung)
     [InlineData(Tag, "12:00", "14:00", 120, "Die Pause muss kürzer als die erfasste Zeit sein.")]
     public async Task TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(string tag, string von, string bis, int pause, string meldung)
     {
+        if (tag == Morgen) tag = DateTime.Today.AddDays(1).ToString("yyyy-MM-dd");
         var (client, projekt, vorher) = await VorbereitenAsync();
         using (client)
         {
