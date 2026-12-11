@@ -3,7 +3,7 @@ using Tempus.Api.Tests.Infrastruktur;
 
 namespace Tempus.Api.Tests;
 
-// TZ4 Zeiterfassung: Buchung erfassen, korrigieren, löschen (F05, F06, F08).
+// TZ1/TZ2 Zeiterfassung: Buchung erfassen, korrigieren, löschen, nach Neuanmeldung vorhanden (F01, F06, F08).
 // Testtag: Sonntag 29.11.2026 (planfrei, in den Demodaten leer).
 [Collection("Tempus")]
 public class ZeiterfassungTests(TempusUmgebung umgebung)

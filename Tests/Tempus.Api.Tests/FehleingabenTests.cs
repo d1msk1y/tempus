@@ -3,7 +3,7 @@ using Tempus.Api.Tests.Infrastruktur;
 
 namespace Tempus.Api.Tests;
 
-// TZ7 Fehleingaben: Ungültige Eingaben werden mit verständlicher Meldung abgelehnt
+// TZ7 (und TZ2) Fehleingaben: Ungültige Eingaben werden mit verständlicher Meldung abgelehnt
 // und verändern keine gespeicherten Daten (Vorher/Nachher-Vergleich der Buchungen).
 // Testtag: Samstag 21.11.2026 mit einer Referenzbuchung 08:00–10:00.
 [Collection("Tempus")]

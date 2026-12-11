@@ -8,7 +8,7 @@ public enum Rolle
     MitarbeitFremd,     // Ziel für unzulässige Zugriffe
     Korrektur,          // TF-AB-01
     Fehleingabe,        // TF-FE-*
-    Wettlauf,           // TF-LA-03
+    Wettlauf,           // TF-LA-01
     PL_Kundenportal,
     Entwicklungsleitung,
     HR,

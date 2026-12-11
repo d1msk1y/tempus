@@ -4,7 +4,7 @@ using Tempus.Api.Tests.Infrastruktur;
 
 namespace Tempus.Api.Tests;
 
-// TZ5 Abrechnung: Monatssaldo, Projektbericht, Stundenliste HR und Lohnblatt (F10–F21).
+// TZ3–TZ5 Abrechnung: Projektbericht, Saldo, Stundenliste HR und Lohnblatt (F07–F12, F15, F18–F21).
 // Alle Sollwerte sind von Hand berechnet (Herleitung im Kommentar und in 02_Testfaelle.md).
 // Für A2, A3 und F21 legt die Administration eigene Testpersonen an, damit die Ausgangsdaten bekannt sind.
 [Collection("Tempus")]

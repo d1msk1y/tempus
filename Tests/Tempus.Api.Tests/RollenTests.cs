@@ -4,7 +4,7 @@ using Tempus.Api.Tests.Infrastruktur;
 
 namespace Tempus.Api.Tests;
 
-// TZ6 Rollenrechte: Jede Rolle sieht und ändert nur, was sie darf (F02, F12, F14, F17).
+// TZ6 Rollenrechte: Jede Rolle sieht und ändert nur, was sie darf (F09, F10, F13, F15, F18, F21, F22, Q02).
 // Unzulässige Aufrufe gehen direkt an die Schnittstelle, nicht nur über die Oberfläche.
 [Collection("Tempus")]
 public class RollenTests(TempusUmgebung umgebung)
