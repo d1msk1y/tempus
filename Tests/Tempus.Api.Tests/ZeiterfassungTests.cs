@@ -124,4 +124,109 @@ public class ZeiterfassungTests(TempusUmgebung umgebung)
         Assert.Equal("Buchung B", buchungB.GetProperty("note").GetString());
         Assert.Equal(HttpStatusCode.BadRequest, antwort.StatusCode);
     }
+
+    // ---------- Stempeluhr und Nachtschicht (F04, F05) ----------
+    // Eigene Testpersonen, weil die Stempeluhr am aktuellen Tag bucht.
+
+    static readonly int[] Vollzeit = [480, 480, 480, 480, 480, 0, 0];
+    static string HeuteIso => DateTime.Today.ToString("yyyy-MM-dd");
+    static string HeuteMonat => DateTime.Today.ToString("yyyy-MM");
+    static int MinuteJetzt => DateTime.Now.Hour * 60 + DateTime.Now.Minute;
+    static string Uhrzeit(int minuten) => $"{minuten / 60:00}:{minuten % 60:00}";
+
+    // Wartet, falls die aktuelle Minute fast vorbei ist, damit Start und sofortiges Stoppen in derselben Minute liegen.
+    static async Task MinutenanfangAbwartenAsync()
+    {
+        if (DateTime.Now.Second >= 50) await Task.Delay(TimeSpan.FromSeconds(61 - DateTime.Now.Second));
+    }
+
+    [Fact]
+    public async Task TF_ZE_06_Stempeluhr_StartenUndVerwerfen_ErzeugtKeineBuchung()
+    {
+        var (person, _, _) = await umgebung.TestpersonAnlegenAsync("uhr", "2026-11-02", 0, Vollzeit);
+        using (person)
+        {
+            var kp = await person.ProjektIdAsync(Konten.Kundenportal);
+            await MinutenanfangAbwartenAsync();
+
+            var minuteVorher = MinuteJetzt;
+            var starten = await person.PostAsync("api/timer/start", new { projectId = kp, note = "TF-ZE-06" });
+            var minuteNachher = MinuteJetzt;
+            Assert.Equal(HttpStatusCode.NoContent, starten.StatusCode);
+            var uhr = (await person.StateAsync(HeuteMonat)).GetProperty("timer");
+            Assert.Equal(kp, uhr.GetProperty("projectId").GetInt32());
+            Assert.InRange(uhr.GetProperty("fromMin").GetInt32(), minuteVorher, minuteNachher);
+
+            var nochmals = await person.PostAsync("api/timer/start", new { projectId = kp, note = "TF-ZE-06" });
+            Assert.Equal(HttpStatusCode.BadRequest, nochmals.StatusCode);
+            Assert.Equal("Stempeluhr läuft bereits.", await TempusClient.Fehler(nochmals));
+
+            var sofortStoppen = await person.PostAsync("api/timer/stop", new { pause = 0 });
+            Assert.Equal(HttpStatusCode.BadRequest, sofortStoppen.StatusCode);
+            Assert.Equal("Mindestens eine volle Zeitminute abwarten oder die Uhr verwerfen.", await TempusClient.Fehler(sofortStoppen));
+
+            Assert.Equal(HttpStatusCode.NoContent, (await person.DeleteAsync("api/timer")).StatusCode);
+            var nochmalsVerwerfen = await person.DeleteAsync("api/timer");
+            Assert.Equal(HttpStatusCode.BadRequest, nochmalsVerwerfen.StatusCode);
+            Assert.Equal("Keine laufende Stempeluhr.", await TempusClient.Fehler(nochmalsVerwerfen));
+
+            var state = await person.StateAsync(HeuteMonat);
+            Assert.Equal(System.Text.Json.JsonValueKind.Null, state.GetProperty("timer").ValueKind);
+            Assert.Empty(TempusClient.Buchungen(state, HeuteIso));
+        }
+    }
+
+    [Fact]
+    public async Task TF_ZE_07_Stempeluhr_NachEinerMinuteStoppen_ErzeugtBuchungAbStartzeit()
+    {
+        var (person, _, _) = await umgebung.TestpersonAnlegenAsync("stempel", "2026-11-02", 0, Vollzeit);
+        using (person)
+        {
+            var kp = await person.ProjektIdAsync(Konten.Kundenportal);
+            Assert.Equal(HttpStatusCode.NoContent, (await person.PostAsync("api/timer/start", new { projectId = kp, note = "TF-ZE-07" })).StatusCode);
+            var startMinute = (await person.StateAsync(HeuteMonat)).GetProperty("timer").GetProperty("fromMin").GetInt32();
+
+            await Task.Delay(TimeSpan.FromSeconds(61));
+
+            // F03: manuelle Buchung, die sich mit der laufenden Uhr überschneidet
+            var konflikt = await person.BuchenAsync(HeuteIso, "00:00", Uhrzeit(MinuteJetzt), 0, kp);
+            Assert.Equal(HttpStatusCode.BadRequest, konflikt.StatusCode);
+            Assert.Equal("Dieser Zeitraum überschneidet sich mit der laufenden Stempeluhr.", await TempusClient.Fehler(konflikt));
+
+            var stoppen = await person.PostAsync("api/timer/stop", new { pause = 0 });
+            var stoppMinute = MinuteJetzt;
+            Assert.Equal(HttpStatusCode.NoContent, stoppen.StatusCode);
+
+            var state = await person.StateAsync(HeuteMonat);
+            Assert.Equal(System.Text.Json.JsonValueKind.Null, state.GetProperty("timer").ValueKind);
+            var buchung = Assert.Single(TempusClient.Buchungen(state, HeuteIso));
+            Assert.Equal(startMinute, buchung.GetProperty("fromMin").GetInt32());
+            Assert.InRange(buchung.GetProperty("toMin").GetInt32(), startMinute + 1, stoppMinute);
+            Assert.Equal(0, buchung.GetProperty("pause").GetInt32());
+            Assert.Equal(Konten.Kundenportal, buchung.GetProperty("project").GetString());
+            Assert.Equal("TF-ZE-07", buchung.GetProperty("note").GetString());
+        }
+    }
+
+    [Fact]
+    public async Task TF_ZE_08_Nachtschicht_WirdAlsZweiTagesbuchungenErfasst()
+    {
+        var (person, _, _) = await umgebung.TestpersonAnlegenAsync("nacht", "2026-11-02", 0, Vollzeit);
+        using (person)
+        {
+            var kp = await person.ProjektIdAsync(Konten.Kundenportal);
+
+            var amStueck = await person.BuchenAsync("2026-11-06", "22:00", "06:00", 0, kp);
+            Assert.Equal(HttpStatusCode.BadRequest, amStueck.StatusCode);
+            Assert.Equal("Das Ende muss am selben Tag nach dem Beginn liegen.", await TempusClient.Fehler(amStueck));
+
+            Assert.Equal(HttpStatusCode.NoContent, (await person.BuchenAsync("2026-11-06", "22:00", "24:00", 0, kp)).StatusCode);
+            Assert.Equal(HttpStatusCode.NoContent, (await person.BuchenAsync("2026-11-07", "00:00", "06:00", 0, kp)).StatusCode);
+
+            var tage = (await person.StateAsync("2026-11")).GetProperty("days").EnumerateArray().ToDictionary(d => d.GetProperty("day").GetString()!);
+            Assert.Equal(120, tage["2026-11-06"].GetProperty("arbeit").GetInt32());
+            Assert.Equal(360, tage["2026-11-07"].GetProperty("arbeit").GetInt32());
+            Assert.Equal(360, tage["2026-11-07"].GetProperty("delta").GetInt32());  // planfreier Samstag
+        }
+    }
 }
