@@ -7,9 +7,9 @@ Zwei Testprojekte (xUnit, .NET 10):
 | Projekt | Was wird getestet | Braucht Server? |
 |---|---|---|
 | `Tempus.Core.Tests` | Komponententests: Nettozeit, Zeit-/Datumsformat, Tagesberechnung bei Abwesenheiten, Lohnberechnung inkl. Rundung (Grenzwerte, Äquivalenzklassen, Entscheidungstabelle) | nein |
-| `Tempus.Api.Tests` | Schnittstellentests über HTTP: Zeiterfassung, Abrechnung, Monatsabschluss, Rollenrechte, Fehleingaben, gleichzeitige Nutzung | ja (lokal oder Testserver) |
+| `Tempus.Api.Tests` | Schnittstellentests über HTTP: Zeiterfassung inkl. Stempeluhr, Abrechnung, Monatsabschluss, Rollenrechte, Fehleingaben, gleichzeitige Nutzung | ja (lokal oder Testserver) |
 
-Die Testfall-IDs in den Methodennamen (z. B. `TF_AB_03`) sind dieselben wie in `01_Testkonzept.md` und `02_Testfaelle.md`.
+Die Testfall-IDs in den Methodennamen (z. B. `TF_AB_03`) sind dieselben wie in `01_Testkonzept.md` und `02_Testfaelle.md`. Massgebend ist `02_Testfaelle.md`.
 
 ## Voraussetzungen
 
@@ -59,19 +59,21 @@ Danach wie oben `dotnet test`. Die Tests verwenden auf dem Server diese Konten:
 | HR | elena.rossi |
 | Administration | andrea.schmid |
 
-Für die Abrechnungs- und Monatsabschlusstests legt die Administration pro Lauf eigene Testpersonen an (`g04.teilzeit.<Lauf-ID>`, `g04.absenz.…`, `g04.lohn.…`, `g04.konflikt.…`, `g04.abschluss.…` usw., insgesamt 11 pro Lauf), damit Soll und Saldo von Hand berechnet werden können und Abschlüsse keine echten Konten sperren. Konten lassen sich in Tempus nicht löschen; die Testpersonen bleiben deshalb auf dem Server.
+Für Stempeluhr, Abrechnung, Anmeldesperre und Monatsabschluss legt die Administration pro Lauf eigene Testpersonen an (`g04.uhr.<Lauf-ID>`, `g04.teilzeit.…`, `g04.absenz.…`, `g04.sperre.…`, `g04.abschluss.…` usw., insgesamt 18 pro Lauf), damit Soll und Saldo von Hand berechnet werden können und Abschlüsse oder Sperren keine echten Konten treffen. Konten lassen sich in Tempus nicht löschen; die Testpersonen bleiben deshalb auf dem Server.
 
-Die Tests räumen ihre Buchungen selbst wieder auf. Sie verwenden nur Wochenendtage im November 2026 (14., 15., 21., 22., 28., 29.11.), damit die bekannten Baselines (z. B. nora.keller November 152:10 / −14:20) nicht verändert werden. Ausnahme: TF_RR_10 speichert als Fehlernachweis ein Lohnblatt-Entwurf für elena.rossi im November.
+Die Tests räumen ihre Buchungen selbst wieder auf. Mit bestehenden Konten verwenden sie nur Wochenendtage im November 2026 (14., 15., 21., 22., 28., 29.11.), damit die bekannten Baselines (z. B. nora.keller November 152:10 / −14:20) nicht verändert werden. Ausnahme: TF_RR_10 speichert als Fehlernachweis einen Lohnblatt-Entwurf für elena.rossi im November. TF_RR_11 (Projekt anlegen) läuft nur lokal, weil sich Projekte nicht löschen lassen.
+
+Die Tests nicht um Mitternacht starten: TF_ZE_06/07 arbeiten mit der Stempeluhr und der aktuellen Uhrzeit (TF_ZE_07 wartet gut eine Minute).
 
 Lasttest auf dem Server nur nach Absprache in der Gruppe (alle 50 Konten werden gleichzeitig angemeldet).
 
 ## Erwartete Ergebnisse
 
-Stand 11.12.2026, lokal mit Tempus 1.1.0 (009b57c):
+Stand 12.12.2026, lokal mit Tempus 1.1.0 (009b57c):
 
 - `Tempus.Core.Tests`: 59 bestanden
-- `Tempus.Api.Tests`: 48 bestanden, 3 fehlgeschlagen, 2 übersprungen (Last)
-- Last (mit `TEMPUS_RUN_LOAD=1`): 2 bestanden
+- `Tempus.Api.Tests`: 57 bestanden, 3 fehlgeschlagen, 2 übersprungen (Last)
+- mit `TEMPUS_RUN_LOAD=1`: 59 bestanden, 3 fehlgeschlagen
 
 Die 3 fehlschlagenden Tests sind **absichtlich** so geschrieben, dass sie das erwartete Verhalten prüfen. Sie weisen gefundene Fehler nach:
 
