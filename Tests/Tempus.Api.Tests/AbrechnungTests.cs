@@ -186,4 +186,22 @@ public class AbrechnungTests(TempusUmgebung umgebung)
             Assert.Equal(0, Wert(Summe(await person.StateAsync("2026-11")), "credit"));
         }
     }
+
+    [Fact]
+    public async Task TF_AB_06_Buchung_AnBewilligtemFerientag_WirdAbgelehnt()
+    {
+        var (person, _, _) = await umgebung.TestpersonAnlegenAsync("ferientag", "2026-11-02", 0, Vollzeit);
+        using (person)
+        {
+            await umgebung.AbwesenheitBewilligenAsync(person, "2026-11-12", "2026-11-12", "Ferien");
+
+            var antwort = await person.BuchenAsync("2026-11-12", "08:00", "12:00", 0, await person.ProjektIdAsync(Konten.Kundenportal));
+
+            Assert.Equal(HttpStatusCode.BadRequest, antwort.StatusCode);
+            Assert.Equal("Für diesen Tag ist eine ganztägige Abwesenheit bewilligt.", await TempusClient.Fehler(antwort));
+            var state = await person.StateAsync("2026-11");
+            Assert.Empty(TempusClient.Buchungen(state, "2026-11-12"));
+            Assert.Equal(480, Wert(Summe(state), "credit"));
+        }
+    }
 }

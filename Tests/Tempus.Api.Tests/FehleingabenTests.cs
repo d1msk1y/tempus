@@ -14,6 +14,7 @@ public class FehleingabenTests(TempusUmgebung umgebung)
     // Platzhalter in den Testdaten: wird beim Ausführen durch das Datum von morgen ersetzt,
     // damit der Test auch nach 2026 noch einen Tag in der Zukunft prüft.
     const string Morgen = "MORGEN";
+    const string Heute = "HEUTE";
 
     async Task<(TempusClient Client, int Projekt, string Vorher)> VorbereitenAsync()
     {
@@ -39,9 +40,11 @@ public class FehleingabenTests(TempusUmgebung umgebung)
     [InlineData(Tag, "14:00", "13:00", 0, "Das Ende muss am selben Tag nach dem Beginn liegen.")]
     [InlineData(Tag, "14:00", "14:00", 0, "Das Ende muss am selben Tag nach dem Beginn liegen.")]
     [InlineData(Tag, "12:00", "14:00", 120, "Die Pause muss kürzer als die erfasste Zeit sein.")]
+    [InlineData(Heute, "00:00", "24:00", 0, "Das Ende liegt in der Zukunft.")]                               // Ende nach aktueller Uhrzeit
     public async Task TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(string tag, string von, string bis, int pause, string meldung)
     {
         if (tag == Morgen) tag = DateTime.Today.AddDays(1).ToString("yyyy-MM-dd");
+        if (tag == Heute) tag = DateTime.Today.ToString("yyyy-MM-dd");
         var (client, projekt, vorher) = await VorbereitenAsync();
         using (client)
         {
@@ -137,5 +140,25 @@ public class FehleingabenTests(TempusUmgebung umgebung)
 
         Assert.Equal(HttpStatusCode.Unauthorized, antwort.StatusCode);
         Assert.Equal("Login oder Passwort stimmt nicht.", await TempusClient.Fehler(antwort));
+    }
+
+    [Fact]
+    public async Task TF_FE_08_Anmeldung_Nach10Fehlversuchen_WirdGesperrt()
+    {
+        // Eigene Testperson, damit kein Konto der Gruppe gesperrt wird
+        var (person, _, login) = await umgebung.TestpersonAnlegenAsync("sperre", "2026-11-02", 0, [480, 480, 480, 480, 480, 0, 0]);
+        person.Dispose();
+        using var http = TempusClient.NeuerHttpClient(umgebung.BaseUrl);
+
+        for (var i = 1; i <= 10; i++)
+        {
+            var falsch = await TempusClient.LoginVersuchAsync(http, login, $"falsch-{i}");
+            Assert.Equal(HttpStatusCode.Unauthorized, falsch.StatusCode);
+            Assert.Equal("Login oder Passwort stimmt nicht.", await TempusClient.Fehler(falsch));
+        }
+        var richtig = await TempusClient.LoginVersuchAsync(http, login, Konten.TestpersonPasswort);
+
+        Assert.Equal((HttpStatusCode)429, richtig.StatusCode);
+        Assert.Equal("Zu viele Anmeldeversuche. In zwei Minuten erneut versuchen.", await TempusClient.Fehler(richtig));
     }
 }

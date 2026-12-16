@@ -192,4 +192,68 @@ public class MonatsabschlussTests(TempusUmgebung umgebung)
         Assert.Equal(HttpStatusCode.Forbidden, antwort.StatusCode);
         Assert.False((await client.StateAsync("2026-10")).GetProperty("closed").GetBoolean());
     }
+
+    Task<HttpResponseMessage> MonatAsync(TempusClient hr, int personId, string monat, bool abgeschlossen)
+        => hr.PostAsync($"api/people/{personId}/close", new { month = monat, closed = abgeschlossen });
+
+    static async Task AbgelehntAsync(HttpResponseMessage antwort, string meldung)
+    {
+        Assert.Equal(HttpStatusCode.BadRequest, antwort.StatusCode);
+        Assert.Equal(meldung, await TempusClient.Fehler(antwort));
+    }
+
+    [Fact]
+    public async Task TF_MA_09_Reihenfolge_FruehereMonateZuerstAbschliessen_JuengstenZuerstOeffnen()
+    {
+        // Eintritt 01.10.2026, damit es zwei Monate gibt
+        var (person, id, _) = await umgebung.TestpersonAnlegenAsync("reihenfolge", "2026-10-01", 0, Vollzeit);
+        using (person)
+        {
+            using var hr = await umgebung.AlsAsync(Rolle.HR);
+
+            await AbgelehntAsync(await MonatAsync(hr, id, "2026-11", true), "Bitte zuerst die früheren Monate abschliessen.");
+            Assert.Equal(HttpStatusCode.NoContent, (await MonatAsync(hr, id, "2026-10", true)).StatusCode);
+            Assert.Equal(HttpStatusCode.NoContent, (await MonatAsync(hr, id, "2026-11", true)).StatusCode);
+            await AbgelehntAsync(await MonatAsync(hr, id, "2026-10", true), "Monat ist bereits abgeschlossen.");
+            await AbgelehntAsync(await MonatAsync(hr, id, "2026-10", false), "Bitte zuerst den jüngsten Abschluss öffnen.");
+            Assert.Equal(HttpStatusCode.NoContent, (await MonatAsync(hr, id, "2026-11", false)).StatusCode);
+            Assert.Equal(HttpStatusCode.NoContent, (await MonatAsync(hr, id, "2026-10", false)).StatusCode);
+            await AbgelehntAsync(await MonatAsync(hr, id, "2026-10", false), "Monat ist bereits offen.");
+            await AbgelehntAsync(await MonatAsync(hr, id, "2026-09", true), "Monat liegt vor dem Eintritt.");
+
+            Assert.False((await person.StateAsync("2026-10")).GetProperty("closed").GetBoolean());
+            Assert.False((await person.StateAsync("2026-11")).GetProperty("closed").GetBoolean());
+        }
+    }
+
+    [Fact]
+    public async Task TF_MA_10_Aenderungsprotokoll_ZeigtVorgaengeMitPersonUndZeitpunkt()
+    {
+        var (person, id, _) = await umgebung.TestpersonAnlegenAsync("protokoll", "2026-11-02", 0, Vollzeit);
+        using (person)
+        {
+            string adminName;
+            using (var admin = await umgebung.AlsAsync(Rolle.Admin))
+                adminName = (await admin.StateAsync(Monat)).GetProperty("actor").GetProperty("name").GetString()!;
+            using var hr = await umgebung.AlsAsync(Rolle.HR);
+            var hrName = (await hr.StateAsync(Monat)).GetProperty("actor").GetProperty("name").GetString()!;
+
+            Assert.Equal(HttpStatusCode.NoContent, (await person.BuchenAsync("2026-11-10", "08:00", "12:00", 0, await person.ProjektIdAsync(Konten.Kundenportal))).StatusCode);
+            Assert.Equal(HttpStatusCode.NoContent, (await AbschliessenAsync(hr, id)).StatusCode);
+
+            var eigenes = (await person.StateAsync(Monat)).GetProperty("audit");
+            var alsHr = (await hr.StateAsync(Monat, id)).GetProperty("audit");
+
+            var eintraege = eigenes.EnumerateArray().ToList();
+            Assert.Equal(3, eintraege.Count);
+            Assert.Equal(("Monat 2026-11 abgeschlossen", hrName), Eintrag(eintraege[0]));
+            Assert.Equal(("Arbeitszeit erfasst · 2026-11-10 08:00–12:00, 0 min Pause", "G04 Test protokoll"), Eintrag(eintraege[1]));
+            Assert.Equal(("Konto und Wochenplan angelegt", adminName), Eintrag(eintraege[2]));
+            Assert.All(eintraege, e => Assert.False(string.IsNullOrEmpty(e.GetProperty("at").GetString())));
+            Assert.Equal(eigenes.GetRawText(), alsHr.GetRawText());
+        }
+
+        static (string, string) Eintrag(System.Text.Json.JsonElement e)
+            => (e.GetProperty("action").GetString()!, e.GetProperty("actor").GetString()!);
+    }
 }

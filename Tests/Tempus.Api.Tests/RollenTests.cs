@@ -89,9 +89,14 @@ public class RollenTests(TempusUmgebung umgebung)
     {
         using var jonas = await umgebung.AlsAsync(Rolle.Entwicklungsleitung);
 
+        var liste = (await jonas.StateAsync("2026-11")).GetProperty("projects").EnumerateArray()
+            .Select(p => p.GetProperty("name").GetString()!).OrderBy(n => n).ToArray();
+
         var bericht = await TempusClient.Json(await jonas.GetAsync("api/project-report?month=2026-11"));
 
-        Assert.Equal(new[] { Konten.Betrieb, Konten.Weiterbildung, Konten.Kundenportal }.OrderBy(n => n), Projektnamen(bericht));
+        // Genau die Projekte der Projektliste, auch solche ohne Buchungen (F15)
+        Assert.Equal(liste, Projektnamen(bericht));
+        Assert.Subset(liste.ToHashSet(), new[] { Konten.Betrieb, Konten.Weiterbildung, Konten.Kundenportal }.ToHashSet());
     }
 
     [Theory]
@@ -164,5 +169,28 @@ public class RollenTests(TempusUmgebung umgebung)
         foreach (var a in state.GetProperty("absences").EnumerateArray().Where(a => a.GetProperty("status").GetString() == "Beantragt"
                      && a.GetProperty("note").GetString() == "g04-Test"))
             await client.PutAsync($"api/absences/{a.GetProperty("id").GetInt32()}", new { status = "Zurückgezogen" });
+    }
+
+    // Nur lokal: Projekte lassen sich in Tempus nicht löschen und wären auf dem Server für alle sichtbar.
+    [SkippableFact]
+    public async Task TF_RR_11_Projekt_NurAdministrationLegtEindeutigesProjektAn()
+    {
+        Skip.IfNot(Einstellungen.IstLokal, "Nur lokal (Projekte lassen sich auf dem Server nicht wieder löschen).");
+        var name = $"g04 Testprojekt {umgebung.LaufId}";
+        var verboten = $"g04 Verboten {umgebung.LaufId}";
+        using var admin = await umgebung.AlsAsync(Rolle.Admin);
+        using var hr = await umgebung.AlsAsync(Rolle.HR);
+
+        var anlegen = await admin.PostAsync("api/projects", new { name });
+        var doppelt = await admin.PostAsync("api/projects", new { name });
+        var alsHr = await hr.PostAsync("api/projects", new { name = verboten });
+
+        Assert.Equal(HttpStatusCode.NoContent, anlegen.StatusCode);
+        Assert.Equal(HttpStatusCode.BadRequest, doppelt.StatusCode);
+        Assert.Equal("Projektname bereits vorhanden.", await TempusClient.Fehler(doppelt));
+        Assert.Equal(HttpStatusCode.Forbidden, alsHr.StatusCode);
+        var namen = (await admin.StateAsync("2026-11")).GetProperty("projects").EnumerateArray().Select(p => p.GetProperty("name").GetString()).ToList();
+        Assert.Single(namen, n => n == name);
+        Assert.DoesNotContain(verboten, namen);
     }
 }
