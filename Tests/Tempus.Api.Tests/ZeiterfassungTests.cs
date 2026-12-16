@@ -114,7 +114,7 @@ public class ZeiterfassungTests(TempusUmgebung umgebung)
         await nora.DeleteAsync($"api/entries/{idA}");
         await nora.BuchenAsync(Tag, "14:00", "16:00", 0, kp, "Buchung B");
         var idB = Assert.Single(TempusClient.Buchungen(await nora.StateAsync("2026-11"), Tag)).GetProperty("id").GetInt32();
-        Skip.If(idA != idB, "ID wurde nicht wiederverwendet (andere Buchungen dazwischen) – Vorbedingung nicht erfüllt.");
+        Skip.If(idA != idB, $"ID wurde nicht wiederverwendet (A = {idA}, B = {idB}) – Vorbedingung nicht erfüllt.");
 
         // Tab 1 speichert seine veraltete Änderung an A
         var antwort = await nora.AendernAsync(idA, Tag, "08:00", "09:30", 0, kp, "Buchung A geändert");
@@ -129,15 +129,21 @@ public class ZeiterfassungTests(TempusUmgebung umgebung)
     // Eigene Testpersonen, weil die Stempeluhr am aktuellen Tag bucht.
 
     static readonly int[] Vollzeit = [480, 480, 480, 480, 480, 0, 0];
-    static string HeuteIso => DateTime.Today.ToString("yyyy-MM-dd");
-    static string HeuteMonat => DateTime.Today.ToString("yyyy-MM");
-    static int MinuteJetzt => DateTime.Now.Hour * 60 + DateTime.Now.Minute;
     static string Uhrzeit(int minuten) => $"{minuten / 60:00}:{minuten % 60:00}";
+    static int Minute(DateTime zeit) => zeit.Hour * 60 + zeit.Minute;
 
-    // Wartet, falls die aktuelle Minute fast vorbei ist, damit Start und sofortiges Stoppen in derselben Minute liegen.
-    static async Task MinutenanfangAbwartenAsync()
+    // Die Stempeluhr arbeitet mit der Uhr des Servers, nicht mit der des Testrechners (auf dem Testserver
+    // lagen die Uhren am 16.12.2026 rund 3 Minuten auseinander). Die Serverzeit kommt aus dem Date-Header.
+    static DateTime ServerZeit(HttpResponseMessage antwort)
+        => (antwort.Headers.Date ?? throw new InvalidOperationException("Antwort ohne Date-Header.")).ToLocalTime().DateTime;
+
+    static async Task<DateTime> ServerZeitAsync(TempusClient client) => ServerZeit(await client.GetAsync("api/state?month=2026-11"));
+
+    // Wartet, falls die Serverminute fast vorbei ist, damit Start und sofortiges Stoppen in derselben Minute liegen.
+    static async Task MinutenanfangAbwartenAsync(TempusClient client)
     {
-        if (DateTime.Now.Second >= 50) await Task.Delay(TimeSpan.FromSeconds(61 - DateTime.Now.Second));
+        var sekunde = (await ServerZeitAsync(client)).Second;
+        if (sekunde >= 50) await Task.Delay(TimeSpan.FromSeconds(62 - sekunde));
     }
 
     [Fact]
@@ -147,15 +153,15 @@ public class ZeiterfassungTests(TempusUmgebung umgebung)
         using (person)
         {
             var kp = await person.ProjektIdAsync(Konten.Kundenportal);
-            await MinutenanfangAbwartenAsync();
+            await MinutenanfangAbwartenAsync(person);
 
-            var minuteVorher = MinuteJetzt;
             var starten = await person.PostAsync("api/timer/start", new { projectId = kp, note = "TF-ZE-06" });
-            var minuteNachher = MinuteJetzt;
             Assert.Equal(HttpStatusCode.NoContent, starten.StatusCode);
-            var uhr = (await person.StateAsync(HeuteMonat)).GetProperty("timer");
+            var startZeit = ServerZeit(starten);
+            var heuteMonat = startZeit.ToString("yyyy-MM");
+            var uhr = (await person.StateAsync(heuteMonat)).GetProperty("timer");
             Assert.Equal(kp, uhr.GetProperty("projectId").GetInt32());
-            Assert.InRange(uhr.GetProperty("fromMin").GetInt32(), minuteVorher, minuteNachher);
+            Assert.InRange(uhr.GetProperty("fromMin").GetInt32(), Minute(startZeit) - 1, Minute(startZeit));
 
             var nochmals = await person.PostAsync("api/timer/start", new { projectId = kp, note = "TF-ZE-06" });
             Assert.Equal(HttpStatusCode.BadRequest, nochmals.StatusCode);
@@ -170,9 +176,9 @@ public class ZeiterfassungTests(TempusUmgebung umgebung)
             Assert.Equal(HttpStatusCode.BadRequest, nochmalsVerwerfen.StatusCode);
             Assert.Equal("Keine laufende Stempeluhr.", await TempusClient.Fehler(nochmalsVerwerfen));
 
-            var state = await person.StateAsync(HeuteMonat);
+            var state = await person.StateAsync(heuteMonat);
             Assert.Equal(System.Text.Json.JsonValueKind.Null, state.GetProperty("timer").ValueKind);
-            Assert.Empty(TempusClient.Buchungen(state, HeuteIso));
+            Assert.Empty(TempusClient.Buchungen(state, state.GetProperty("today").GetString()!));
         }
     }
 
@@ -183,23 +189,27 @@ public class ZeiterfassungTests(TempusUmgebung umgebung)
         using (person)
         {
             var kp = await person.ProjektIdAsync(Konten.Kundenportal);
-            Assert.Equal(HttpStatusCode.NoContent, (await person.PostAsync("api/timer/start", new { projectId = kp, note = "TF-ZE-07" })).StatusCode);
-            var startMinute = (await person.StateAsync(HeuteMonat)).GetProperty("timer").GetProperty("fromMin").GetInt32();
+            var starten = await person.PostAsync("api/timer/start", new { projectId = kp, note = "TF-ZE-07" });
+            Assert.Equal(HttpStatusCode.NoContent, starten.StatusCode);
+            var heuteMonat = ServerZeit(starten).ToString("yyyy-MM");
+            var startState = await person.StateAsync(heuteMonat);
+            var heute = startState.GetProperty("today").GetString()!;
+            var startMinute = startState.GetProperty("timer").GetProperty("fromMin").GetInt32();
 
             await Task.Delay(TimeSpan.FromSeconds(61));
 
-            // F03: manuelle Buchung, die sich mit der laufenden Uhr überschneidet
-            var konflikt = await person.BuchenAsync(HeuteIso, "00:00", Uhrzeit(MinuteJetzt), 0, kp);
+            // F03: manuelle Buchung bis zur aktuellen Serverminute, überschneidet sich mit der laufenden Uhr
+            var konflikt = await person.BuchenAsync(heute, "00:00", Uhrzeit(Minute(await ServerZeitAsync(person))), 0, kp);
             Assert.Equal(HttpStatusCode.BadRequest, konflikt.StatusCode);
             Assert.Equal("Dieser Zeitraum überschneidet sich mit der laufenden Stempeluhr.", await TempusClient.Fehler(konflikt));
 
             var stoppen = await person.PostAsync("api/timer/stop", new { pause = 0 });
-            var stoppMinute = MinuteJetzt;
             Assert.Equal(HttpStatusCode.NoContent, stoppen.StatusCode);
+            var stoppMinute = Minute(ServerZeit(stoppen));
 
-            var state = await person.StateAsync(HeuteMonat);
+            var state = await person.StateAsync(heuteMonat);
             Assert.Equal(System.Text.Json.JsonValueKind.Null, state.GetProperty("timer").ValueKind);
-            var buchung = Assert.Single(TempusClient.Buchungen(state, HeuteIso));
+            var buchung = Assert.Single(TempusClient.Buchungen(state, heute));
             Assert.Equal(startMinute, buchung.GetProperty("fromMin").GetInt32());
             Assert.InRange(buchung.GetProperty("toMin").GetInt32(), startMinute + 1, stoppMinute);
             Assert.Equal(0, buchung.GetProperty("pause").GetInt32());
