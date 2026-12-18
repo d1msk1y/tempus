@@ -1,0 +1,476 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="1fdcd08b-fbdf-4c83-8777-2e24d367a5ce" name="schule@JAMIRO 2026-12-18 19:42:18" runUser="jamiro\schule" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-18T19:42:18.9851833+01:00" queuing="2026-12-18T19:42:18.9851838+01:00" start="2026-12-18T19:42:11.3945649+01:00" finish="2026-12-18T19:43:22.4411762+01:00" />
+  <TestSettings name="default" id="b8e3e709-33e7-46f9-aa61-610e407566fe">
+    <Deployment runDeploymentRoot="schule_JAMIRO_2026-12-18_19_42_18" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="7aca5613-6fe1-4dd8-8458-f2dc2361df22" testId="fcc9566e-29b3-adb2-7d0a-b845f17e48c1" testName="Tempus.Api.Tests.ZeiterfassungTests.TF_ZE_07_Stempeluhr_NachEinerMinuteStoppen_ErzeugtBuchungAbStartzeit" computerName="JAMIRO" duration="00:01:01.0882697" startTime="2026-12-18T19:42:18.0290835+01:00" endTime="2026-12-18T19:43:19.1174986+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7aca5613-6fe1-4dd8-8458-f2dc2361df22" />
+    <UnitTestResult executionId="57e35eed-133b-42fc-8ae0-561f57f85a89" testId="f0ffa79e-3fcf-d6f1-6971-80050f9f142b" testName="Tempus.Api.Tests.MonatsabschlussTests.TF_MA_06_Abschliessen_MitOffenemAntrag_WirdAbgelehnt" computerName="JAMIRO" duration="00:00:00.0833817" startTime="2026-12-18T19:43:20.2722290+01:00" endTime="2026-12-18T19:43:20.3557457+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="57e35eed-133b-42fc-8ae0-561f57f85a89" />
+    <UnitTestResult executionId="f734ef63-3b7e-4060-aef0-68c5ff36b797" testId="696d9c56-8c5c-31c4-7a21-3cfbbf95a80f" testName="Tempus.Api.Tests.AbrechnungTests.TF_AB_03_Abwesenheiten_ErgebenGutschriftSaldoUndLohn" computerName="JAMIRO" duration="00:00:00.2030888" startTime="2026-12-18T19:43:21.6845413+01:00" endTime="2026-12-18T19:43:21.8878913+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f734ef63-3b7e-4060-aef0-68c5ff36b797" />
+    <UnitTestResult executionId="c16b5a97-2686-4260-a159-14d1027071c7" testId="1d7066c5-10f2-14b2-017c-6a5dd2b24aff" testName="Tempus.Api.Tests.RollenTests.TF_RR_03_Mitarbeit_Auswertungen_Wird403(pfad: &quot;api/project-report?month=2026-11&quot;)" computerName="JAMIRO" duration="00:00:00.0226052" startTime="2026-12-18T19:43:19.2105191+01:00" endTime="2026-12-18T19:43:19.2333637+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c16b5a97-2686-4260-a159-14d1027071c7" />
+    <UnitTestResult executionId="2e546c18-494a-4aac-a45c-f1f8515c6806" testId="6eca90f7-060c-6011-942a-7c0227571cb3" testName="Tempus.Api.Tests.FehleingabenTests.TF_FE_02_Buchung_NotizMit301Zeichen_WirdAbgelehnt_300Zeichen_Angenommen" computerName="JAMIRO" duration="00:00:00.0372428" startTime="2026-12-18T19:43:21.2301049+01:00" endTime="2026-12-18T19:43:21.2674946+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2e546c18-494a-4aac-a45c-f1f8515c6806" />
+    <UnitTestResult executionId="90197ed5-28ac-4c9b-9405-e5737e92750a" testId="087dffd3-cf5c-a35a-248c-6595b1881dcf" testName="Tempus.Api.Tests.FehleingabenTests.TF_FE_04_Buchung_DirektAnschliessend_IstKeineUeberschneidung" computerName="JAMIRO" duration="00:00:00.0328235" startTime="2026-12-18T19:43:21.6513443+01:00" endTime="2026-12-18T19:43:21.6843495+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="90197ed5-28ac-4c9b-9405-e5737e92750a" />
+    <UnitTestResult executionId="4bb914ad-1d9d-4c85-94a2-956bcce477f3" testId="38e3d827-4969-acaf-c35d-b87f931836c3" testName="Tempus.Api.Tests.RollenTests.TF_RR_07_Leitung_StundenlisteHR_Wird403(rolle: PL_Kundenportal)" computerName="JAMIRO" duration="00:00:00.0207169" startTime="2026-12-18T19:43:19.2987987+01:00" endTime="2026-12-18T19:43:19.3196637+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4bb914ad-1d9d-4c85-94a2-956bcce477f3" />
+    <UnitTestResult executionId="6965f5e9-50d9-40d5-b372-d606605a49a5" testId="ded468e3-0e86-fe92-d045-932a059535f9" testName="Tempus.Api.Tests.ZeiterfassungTests.TF_ZE_05_VeralteteBearbeitung_NachLoeschen_UeberschreibtKeineAndereBuchung" computerName="JAMIRO" duration="00:00:00.0516239" startTime="2026-12-18T19:42:17.8450793+01:00" endTime="2026-12-18T19:42:17.8988373+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6965f5e9-50d9-40d5-b372-d606605a49a5">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Equal() Failure: Strings differ&#xD;
+                   ↓ (pos 8)&#xD;
+Expected: "Buchung B"&#xD;
+Actual:   "Buchung A geändert"&#xD;
+                   ↑ (pos 8)</Message>
+          <StackTrace>   at Tempus.Api.Tests.ZeiterfassungTests.TF_ZE_05_VeralteteBearbeitung_NachLoeschen_UeberschreibtKeineAndereBuchung() in C:\Users\schule\tempus\Tests\Tempus.Api.Tests\ZeiterfassungTests.cs:line 124&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="da59abe5-e6e8-42ec-885b-8bc6776be94f" testId="414a8984-d6d9-419f-3662-4b1d4f00c640" testName="Tempus.Api.Tests.AbrechnungTests.TF_AB_04_AbnahmebeispielF21_Lohnblatt_Ergibt225Franken" computerName="JAMIRO" duration="00:00:00.1086651" startTime="2026-12-18T19:43:22.1718423+01:00" endTime="2026-12-18T19:43:22.2808285+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="da59abe5-e6e8-42ec-885b-8bc6776be94f" />
+    <UnitTestResult executionId="48f69714-eb3a-45d4-98be-882ff4335160" testId="df7efe15-5b80-7cb2-4555-1c154418b7e7" testName="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;2026-02-30&quot;, von: &quot;08:00&quot;, bis: &quot;09:00&quot;, pause: 0, meldung: &quot;Bitte ein gültiges Datum zwischen 2000 und 2099 wä&quot;···)" computerName="JAMIRO" duration="00:00:00.0291643" startTime="2026-12-18T19:43:20.8570715+01:00" endTime="2026-12-18T19:43:20.8863631+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="48f69714-eb3a-45d4-98be-882ff4335160" />
+    <UnitTestResult executionId="6e5835cd-ef51-4b52-925b-acc1d7625742" testId="539453c2-25e0-a146-546c-eaf5ff633eb6" testName="Tempus.Api.Tests.RollenTests.TF_RR_03_Mitarbeit_Auswertungen_Wird403(pfad: &quot;api/hr/hours?month=2026-11&quot;)" computerName="JAMIRO" duration="00:00:00.0215568" startTime="2026-12-18T19:43:19.2555238+01:00" endTime="2026-12-18T19:43:19.2772238+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="6e5835cd-ef51-4b52-925b-acc1d7625742" />
+    <UnitTestResult executionId="cd425b99-0057-4113-a4de-de86588f4d3e" testId="bf8cd759-560c-bb3a-a37c-98f07067a25c" testName="Tempus.Api.Tests.MonatsabschlussTests.TF_MA_05_DefinitivesLohnblatt_NurImAbgeschlossenenMonat_UndSperrtWiederOeffnen" computerName="JAMIRO" duration="00:00:00.0943110" startTime="2026-12-18T19:43:20.3558555+01:00" endTime="2026-12-18T19:43:20.4503065+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="cd425b99-0057-4113-a4de-de86588f4d3e" />
+    <UnitTestResult executionId="015c71ae-a355-4679-8edf-06f1ef28e9da" testId="c871131b-61de-014b-f9e5-c199c5effd54" testName="Tempus.Api.Tests.MonatsabschlussTests.TF_MA_08_EigenenMonatAbschliessen_Wird403(rolle: HR)" computerName="JAMIRO" duration="00:00:00.0242290" startTime="2026-12-18T19:43:19.7986356+01:00" endTime="2026-12-18T19:43:19.8230202+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="015c71ae-a355-4679-8edf-06f1ef28e9da" />
+    <UnitTestResult executionId="d80fc029-43f5-43d3-8807-59208759026c" testId="677b6bbe-c931-71ba-124a-563d99949ba1" testName="Tempus.Api.Tests.MonatsabschlussTests.TF_MA_07_Abschliessen_LaufenderMonat_WirdAbgelehnt" computerName="JAMIRO" duration="00:00:00.0856621" startTime="2026-12-18T19:43:19.9140420+01:00" endTime="2026-12-18T19:43:19.9998858+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d80fc029-43f5-43d3-8807-59208759026c" />
+    <UnitTestResult executionId="2fd8347b-dbbb-4907-b6bd-ae09c1485720" testId="f587f3a5-1933-f7d9-cb0e-5b1fb77c0c55" testName="Tempus.Api.Tests.RollenTests.TF_RR_05_Projektleitung_SiehtNurEigenesProjekt" computerName="JAMIRO" duration="00:00:00.0220086" startTime="2026-12-18T19:43:19.6285525+01:00" endTime="2026-12-18T19:43:19.6506946+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="2fd8347b-dbbb-4907-b6bd-ae09c1485720" />
+    <UnitTestResult executionId="9aee19a8-8817-4288-85d2-9820be6391a9" testId="3b9960ea-c3ed-6ee3-19f5-9be7466f1547" testName="Tempus.Api.Tests.LastTests.TF_LA_01_Wettlauf_20GleicheBuchungenGleichzeitig_GenauEineWirdGespeichert" computerName="JAMIRO" duration="00:00:00.0375335" startTime="2026-12-18T19:43:20.5438367+01:00" endTime="2026-12-18T19:43:20.5818952+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9aee19a8-8817-4288-85d2-9820be6391a9">
+      <Output>
+        <StdOut>Erfolgreich: 1, abgelehnt: 19, gespeichert: 1</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="1380241e-f6e5-4d34-86e1-7076dd4ea4dc" testId="00521847-3ec1-4671-2954-4c05e451e55f" testName="Tempus.Api.Tests.RollenTests.TF_RR_04_Mitarbeit_MonatAbschliessen_Wird403" computerName="JAMIRO" duration="00:00:00.0247262" startTime="2026-12-18T19:43:19.6035534+01:00" endTime="2026-12-18T19:43:19.6284403+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1380241e-f6e5-4d34-86e1-7076dd4ea4dc" />
+    <UnitTestResult executionId="e4450c48-9e42-4472-92ca-8f75d3cf90c9" testId="712cdf98-6a2a-d4b9-81a5-89cee563f8a4" testName="Tempus.Api.Tests.ZeiterfassungTests.TF_ZE_06_Stempeluhr_StartenUndVerwerfen_ErzeugtKeineBuchung" computerName="JAMIRO" duration="00:00:00.3955683" startTime="2026-12-18T19:42:17.4578526+01:00" endTime="2026-12-18T19:42:17.8382942+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e4450c48-9e42-4472-92ca-8f75d3cf90c9" />
+    <UnitTestResult executionId="b2740447-7468-4926-8af1-312ad5f54f98" testId="be648a1d-02a4-1b90-8f2a-ba82cf54fd04" testName="Tempus.Api.Tests.MonatsabschlussTests.TF_MA_08_EigenenMonatAbschliessen_Wird403(rolle: Mitarbeit)" computerName="JAMIRO" duration="00:00:00.0272126" startTime="2026-12-18T19:43:19.7714626+01:00" endTime="2026-12-18T19:43:19.7985435+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b2740447-7468-4926-8af1-312ad5f54f98" />
+    <UnitTestResult executionId="7cc7c2e7-92db-4eb9-8a29-1d0db4564281" testId="d9edbe33-bc5a-a88e-36b3-6b6eaab976f5" testName="Tempus.Api.Tests.RollenTests.TF_RR_06_Entwicklungsleitung_SiehtAlleProjekte" computerName="JAMIRO" duration="00:00:00.0383116" startTime="2026-12-18T19:43:19.4531605+01:00" endTime="2026-12-18T19:43:19.4916494+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7cc7c2e7-92db-4eb9-8a29-1d0db4564281" />
+    <UnitTestResult executionId="4206bf6f-2b11-4d27-bf29-92aa1a70e290" testId="a3ac608c-fd87-09a5-c432-aa24c6fe17e8" testName="Tempus.Api.Tests.FehleingabenTests.TF_FE_06_Buchung_NegativePause_MeldungNenntUrsache" computerName="JAMIRO" duration="00:00:00.0394901" startTime="2026-12-18T19:43:21.5599133+01:00" endTime="2026-12-18T19:43:21.5997635+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4206bf6f-2b11-4d27-bf29-92aa1a70e290">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.NotEqual() Failure: Strings are equal&#xD;
+Expected: Not "Die Pause muss kürzer als die erfasste Zeit sein."&#xD;
+Actual:       "Die Pause muss kürzer als die erfasste Zeit sein."</Message>
+          <StackTrace>   at Tempus.Api.Tests.FehleingabenTests.TF_FE_06_Buchung_NegativePause_MeldungNenntUrsache() in C:\Users\schule\tempus\Tests\Tempus.Api.Tests\FehleingabenTests.cs:line 130&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="9b327c45-f9ed-4ce5-a2ce-9f4fabe33ed9" testId="f89598a3-7854-ddc8-9667-2a291e862776" testName="Tempus.Api.Tests.AbrechnungTests.TF_AB_02_Teilzeit_PensumwechselImMonat_BerechnetSollUndSaldoRichtig" computerName="JAMIRO" duration="00:00:00.0918508" startTime="2026-12-18T19:43:21.9861849+01:00" endTime="2026-12-18T19:43:22.0781813+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9b327c45-f9ed-4ce5-a2ce-9f4fabe33ed9" />
+    <UnitTestResult executionId="dbdf8673-73c9-47ab-9161-fa03cefb6213" testId="27d51059-6340-668c-e3a8-438565e317e3" testName="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;2026-11-21&quot;, von: &quot;12:60&quot;, bis: &quot;13:00&quot;, pause: 0, meldung: &quot;Zeit bitte als HH:mm eingeben.&quot;)" computerName="JAMIRO" duration="00:00:00.0280980" startTime="2026-12-18T19:43:21.0847947+01:00" endTime="2026-12-18T19:43:21.1130307+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="dbdf8673-73c9-47ab-9161-fa03cefb6213" />
+    <UnitTestResult executionId="571ebfb0-95a4-4d15-9438-6bfcfcf7e628" testId="4990cb21-5e41-6faa-1f68-dbfbf8b1b85e" testName="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;HEUTE&quot;, von: &quot;00:00&quot;, bis: &quot;24:00&quot;, pause: 0, meldung: &quot;Das Ende liegt in der Zukunft.&quot;)" computerName="JAMIRO" duration="00:00:00.0284378" startTime="2026-12-18T19:43:20.8283524+01:00" endTime="2026-12-18T19:43:20.8569692+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="571ebfb0-95a4-4d15-9438-6bfcfcf7e628" />
+    <UnitTestResult executionId="00d8e42e-da86-4ea9-9506-e20c25434a5e" testId="6cf553d7-4691-d886-cfba-7ec6f97f517b" testName="Tempus.Api.Tests.RollenTests.TF_RR_07_Leitung_StundenlisteHR_Wird403(rolle: Entwicklungsleitung)" computerName="JAMIRO" duration="00:00:00.0212323" startTime="2026-12-18T19:43:19.2773366+01:00" endTime="2026-12-18T19:43:19.2987118+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="00d8e42e-da86-4ea9-9506-e20c25434a5e" />
+    <UnitTestResult executionId="52579a2a-045e-4247-b038-7a3584d80323" testId="e3d0fcad-fb32-2974-e758-dd9106b805b1" testName="Tempus.Api.Tests.RollenTests.TF_RR_03_Mitarbeit_Auswertungen_Wird403(pfad: &quot;api/hr/slip/1?month=2026-11&quot;)" computerName="JAMIRO" duration="00:00:00.0217639" startTime="2026-12-18T19:43:19.2334629+01:00" endTime="2026-12-18T19:43:19.2554201+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="52579a2a-045e-4247-b038-7a3584d80323" />
+    <UnitTestResult executionId="16ccc020-2fd3-4f29-b9db-bbc3e4e20842" testId="4b6ec91c-6ded-c270-8224-f3a5b9bef5f4" testName="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;2026-11-21&quot;, von: &quot;8:00&quot;, bis: &quot;09:00&quot;, pause: 0, meldung: &quot;Zeit bitte als HH:mm eingeben.&quot;)" computerName="JAMIRO" duration="00:00:00.0280317" startTime="2026-12-18T19:43:20.9139633+01:00" endTime="2026-12-18T19:43:20.9420805+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="16ccc020-2fd3-4f29-b9db-bbc3e4e20842" />
+    <UnitTestResult executionId="5868f3a6-9adb-40a7-875c-ece2992bdc4f" testId="463019d7-adb3-3f59-83f1-ef8b51c815c1" testName="Tempus.Api.Tests.AbrechnungTests.TF_AB_06_Buchung_AnBewilligtemFerientag_WirdAbgelehnt" computerName="JAMIRO" duration="00:00:00.0867183" startTime="2026-12-18T19:43:22.2809311+01:00" endTime="2026-12-18T19:43:22.3678642+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5868f3a6-9adb-40a7-875c-ece2992bdc4f" />
+    <UnitTestResult executionId="154f98ca-8572-404b-943f-1fb28c203244" testId="a5c9f948-d7fc-399a-4aea-de209115581f" testName="Tempus.Api.Tests.RollenTests.TF_RR_08_HR_ProjektberichtUndKontoAnlegen_Wird403" computerName="JAMIRO" duration="00:00:00.0229522" startTime="2026-12-18T19:43:19.4917573+01:00" endTime="2026-12-18T19:43:19.5148289+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="154f98ca-8572-404b-943f-1fb28c203244" />
+    <UnitTestResult executionId="867a7324-d826-43f6-abc0-a596c25d9eb4" testId="42811d57-05e9-2f9e-c327-ce123270fff1" testName="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;2026-11-21&quot;, von: &quot;14:00&quot;, bis: &quot;13:00&quot;, pause: 0, meldung: &quot;Das Ende muss am selben Tag nach dem Beginn liegen&quot;···)" computerName="JAMIRO" duration="00:00:00.0281021" startTime="2026-12-18T19:43:20.9421739+01:00" endTime="2026-12-18T19:43:20.9704272+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="867a7324-d826-43f6-abc0-a596c25d9eb4" />
+    <UnitTestResult executionId="3d91d181-5698-4b88-b3d0-838a181cea04" testId="608cabc2-f901-fe6b-3da9-f841c00e00f3" testName="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;2026-11-21&quot;, von: &quot;14:00&quot;, bis: &quot;14:00&quot;, pause: 0, meldung: &quot;Das Ende muss am selben Tag nach dem Beginn liegen&quot;···)" computerName="JAMIRO" duration="00:00:00.0284151" startTime="2026-12-18T19:43:20.9991868+01:00" endTime="2026-12-18T19:43:21.0271016+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3d91d181-5698-4b88-b3d0-838a181cea04" />
+    <UnitTestResult executionId="9f334dd1-7443-4b20-babd-793fd4bd31eb" testId="f381a34a-5032-b461-f967-e211bf05dc65" testName="Tempus.Api.Tests.ZeiterfassungTests.TF_ZE_04_Loeschen_Buchung_IstDanachNichtMehrVorhanden" computerName="JAMIRO" duration="00:00:00.0297282" startTime="2026-12-18T19:43:19.1179760+01:00" endTime="2026-12-18T19:43:19.1474937+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9f334dd1-7443-4b20-babd-793fd4bd31eb" />
+    <UnitTestResult executionId="e27a946b-88f8-4b28-9729-9998c8f38f4d" testId="0efe4bf8-cf56-e653-47e4-f1c973aa4dab" testName="Tempus.Api.Tests.ZeiterfassungTests.TF_ZE_01_Erfassen_GueltigeBuchung_WirdMitNettozeitGespeichert" computerName="JAMIRO" duration="00:00:00.0287258" startTime="2026-12-18T19:43:19.1476136+01:00" endTime="2026-12-18T19:43:19.1764863+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e27a946b-88f8-4b28-9729-9998c8f38f4d" />
+    <UnitTestResult executionId="7ca07225-3743-455f-b990-523b6b07fca6" testId="8eea2379-cfc1-5947-a697-25f93b1e8a00" testName="Tempus.Api.Tests.MonatsabschlussTests.TF_MA_02_AbgeschlossenerMonat_BuchungAusOffenemMonatHineinverschieben_WirdAbgelehnt" computerName="JAMIRO" duration="00:00:00.0890278" startTime="2026-12-18T19:43:20.0969072+01:00" endTime="2026-12-18T19:43:20.1860557+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7ca07225-3743-455f-b990-523b6b07fca6" />
+    <UnitTestResult executionId="eec58a7b-260f-4c04-a1d4-ecaec061e5e1" testId="17b8a0e1-107d-25be-9437-641d8e44edb2" testName="Tempus.Api.Tests.AbrechnungTests.TF_AB_01_Korrektur_VerschiebtStundenImProjektberichtUndSaldo" computerName="JAMIRO" duration="00:00:00.0979883" startTime="2026-12-18T19:43:21.8879961+01:00" endTime="2026-12-18T19:43:21.9860961+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="eec58a7b-260f-4c04-a1d4-ecaec061e5e1" />
+    <UnitTestResult executionId="25a47daa-3d5f-49d6-9b08-d6c24103197f" testId="abbf133d-b9b4-9a47-d040-31332340ac03" testName="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;2026-11-21&quot;, von: &quot;24:00&quot;, bis: &quot;24:00&quot;, pause: 0, meldung: &quot;Zeit bitte als HH:mm eingeben.&quot;)" computerName="JAMIRO" duration="00:00:00.0285688" startTime="2026-12-18T19:43:21.1706655+01:00" endTime="2026-12-18T19:43:21.1993704+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="25a47daa-3d5f-49d6-9b08-d6c24103197f" />
+    <UnitTestResult executionId="c755f334-8d37-4f29-8f1c-b74865d9a369" testId="da4cdeed-1ef7-feaa-14f6-b080aaf2e87d" testName="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;2026-11-21&quot;, von: &quot;12:00&quot;, bis: &quot;14:00&quot;, pause: 120, meldung: &quot;Die Pause muss kürzer als die erfasste Zeit sein.&quot;)" computerName="JAMIRO" duration="00:00:00.0277204" startTime="2026-12-18T19:43:20.9706003+01:00" endTime="2026-12-18T19:43:20.9984189+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c755f334-8d37-4f29-8f1c-b74865d9a369" />
+    <UnitTestResult executionId="84b0d2e8-5f4c-4447-a3e8-8940e9f6cce5" testId="258922a9-a10e-8eab-8863-d1e1c0fdf27f" testName="Tempus.Api.Tests.RollenTests.TF_RR_10_HR_EigenesLohnblattBearbeiten_Wird403" computerName="JAMIRO" duration="00:00:00.0381465" startTime="2026-12-18T19:43:19.5149482+01:00" endTime="2026-12-18T19:43:19.5534750+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="84b0d2e8-5f4c-4447-a3e8-8940e9f6cce5">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Equal() Failure: Values differ&#xD;
+Expected: Forbidden&#xD;
+Actual:   NoContent</Message>
+          <StackTrace>   at Tempus.Api.Tests.RollenTests.TF_RR_10_HR_EigenesLohnblattBearbeiten_Wird403() in C:\Users\schule\tempus\Tests\Tempus.Api.Tests\RollenTests.cs:line 163&#xD;
+--- End of stack trace from previous location ---</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="948493d7-2ecb-4efe-bdd0-67ee14bbbd42" testId="a1a68019-507d-547c-ef75-aa201f657165" testName="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;2026-09-30&quot;, von: &quot;08:00&quot;, bis: &quot;09:00&quot;, pause: 0, meldung: &quot;Arbeitstag liegt ausserhalb des zulässigen Zeitrau&quot;···)" computerName="JAMIRO" duration="00:00:00.0275308" startTime="2026-12-18T19:43:21.0569841+01:00" endTime="2026-12-18T19:43:21.0847032+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="948493d7-2ecb-4efe-bdd0-67ee14bbbd42" />
+    <UnitTestResult executionId="80a30183-2071-4e5f-b545-50033f36fc64" testId="970d6175-b677-b0bc-dc94-962a72d49f51" testName="Tempus.Api.Tests.RollenTests.TF_RR_02_Mitarbeit_FremdeBuchungAendernUndLoeschen_WirdAbgelehntUndDatenBleiben" computerName="JAMIRO" duration="00:00:00.0508987" startTime="2026-12-18T19:43:19.3654968+01:00" endTime="2026-12-18T19:43:19.4159204+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="80a30183-2071-4e5f-b545-50033f36fc64" />
+    <UnitTestResult executionId="9752fa81-8926-41cd-b2ce-81d4c0202f41" testId="dcb1f4ee-a92e-8aca-effd-fe1fb14cc718" testName="Tempus.Api.Tests.FehleingabenTests.TF_FE_08_Anmeldung_Nach10Fehlversuchen_WirdGesperrt" computerName="JAMIRO" duration="00:00:00.2588633" startTime="2026-12-18T19:43:21.3006172+01:00" endTime="2026-12-18T19:43:21.5597204+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9752fa81-8926-41cd-b2ce-81d4c0202f41" />
+    <UnitTestResult executionId="eb3b2fce-2e06-41a0-9ad4-2d4f966c9b69" testId="b113439a-f683-0c39-fde3-3a1e928e1a6c" testName="Tempus.Api.Tests.ZeiterfassungTests.TF_ZE_08_Nachtschicht_WirdAlsZweiTagesbuchungenErfasst" computerName="JAMIRO" duration="00:00:00.0762448" startTime="2026-12-18T19:42:17.9528094+01:00" endTime="2026-12-18T19:42:18.0289347+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="eb3b2fce-2e06-41a0-9ad4-2d4f966c9b69" />
+    <UnitTestResult executionId="efc117e7-6029-4548-8a9f-9a333b52aa0a" testId="d4a9933f-e3e5-eb44-93b6-6ee0a4429fa9" testName="Tempus.Api.Tests.FehleingabenTests.TF_FE_07_Anmeldung_FalschesPasswort_GibtNeutraleMeldung" computerName="JAMIRO" duration="00:00:00.0210650" startTime="2026-12-18T19:43:21.6004361+01:00" endTime="2026-12-18T19:43:21.6211644+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="efc117e7-6029-4548-8a9f-9a333b52aa0a" />
+    <UnitTestResult executionId="7df62a6b-0eae-4550-8ea6-0025ebd75190" testId="861ac334-c348-d8d1-e185-5225516c1b40" testName="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;21.11.2026&quot;, von: &quot;08:00&quot;, bis: &quot;09:00&quot;, pause: 0, meldung: &quot;Bitte ein gültiges Datum zwischen 2000 und 2099 wä&quot;···)" computerName="JAMIRO" duration="00:00:00.0283520" startTime="2026-12-18T19:43:21.1420413+01:00" endTime="2026-12-18T19:43:21.1705732+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7df62a6b-0eae-4550-8ea6-0025ebd75190" />
+    <UnitTestResult executionId="d0fe46e4-4210-4d04-a78c-e763ebbc8c47" testId="ccd95895-f92c-5411-6252-8d89bbcc6a0d" testName="Tempus.Api.Tests.MonatsabschlussTests.TF_MA_01_AbgeschlossenerMonat_BuchungErfassenAendernLoeschen_WirdAbgelehnt" computerName="JAMIRO" duration="00:00:00.0966236" startTime="2026-12-18T19:43:20.0000200+01:00" endTime="2026-12-18T19:43:20.0967851+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="d0fe46e4-4210-4d04-a78c-e763ebbc8c47" />
+    <UnitTestResult executionId="4d46749a-94eb-4f65-98e8-030af112953f" testId="7c387bcb-ecea-7362-fa57-7e47d805bcaa" testName="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;MORGEN&quot;, von: &quot;08:00&quot;, bis: &quot;09:00&quot;, pause: 0, meldung: &quot;Arbeitstag liegt ausserhalb des zulässigen Zeitrau&quot;···)" computerName="JAMIRO" duration="00:00:00.0272303" startTime="2026-12-18T19:43:20.8864584+01:00" endTime="2026-12-18T19:43:20.9138494+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="4d46749a-94eb-4f65-98e8-030af112953f" />
+    <UnitTestResult executionId="67ae5f76-fce6-43b0-9667-42e3eb1db1ad" testId="06b17ab5-f007-a1ca-1d5c-71c56dced341" testName="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;2026-11-21&quot;, von: &quot;07:00&quot;, bis: &quot;12:00&quot;, pause: 0, meldung: &quot;Dieser Zeitraum überschneidet sich mit einer Buchu&quot;···)" computerName="JAMIRO" duration="00:00:00.0295527" startTime="2026-12-18T19:43:21.0271893+01:00" endTime="2026-12-18T19:43:21.0568907+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="67ae5f76-fce6-43b0-9667-42e3eb1db1ad" />
+    <UnitTestResult executionId="323220b7-3227-40b8-947c-66735bd39802" testId="a3497acd-987b-c001-e067-ceaf6dbbd1d6" testName="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;2026-11-21&quot;, von: &quot;09:00&quot;, bis: &quot;11:00&quot;, pause: 0, meldung: &quot;Dieser Zeitraum überschneidet sich mit einer Buchu&quot;···)" computerName="JAMIRO" duration="00:00:00.0286683" startTime="2026-12-18T19:43:21.1131326+01:00" endTime="2026-12-18T19:43:21.1419536+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="323220b7-3227-40b8-947c-66735bd39802" />
+    <UnitTestResult executionId="3233e203-33ae-44c5-af58-51ca9fdc33aa" testId="bf0bd6c6-ebd9-05dd-a1f0-c1b6cd57fe1a" testName="Tempus.Api.Tests.RollenTests.TF_RR_09_HR_EigeneAbwesenheitBewilligen_Wird403" computerName="JAMIRO" duration="00:00:00.0367904" startTime="2026-12-18T19:43:19.4160468+01:00" endTime="2026-12-18T19:43:19.4530234+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3233e203-33ae-44c5-af58-51ca9fdc33aa" />
+    <UnitTestResult executionId="402bea2d-1f0c-4095-b537-bef7fda54a75" testId="a566e9de-55ca-5692-661f-db2d61d96c59" testName="Tempus.Api.Tests.FehleingabenTests.TF_FE_05_Buchung_KaputterJsonText_Wird400OhneDatenaenderung" computerName="JAMIRO" duration="00:00:00.0327395" startTime="2026-12-18T19:43:21.2679006+01:00" endTime="2026-12-18T19:43:21.3005101+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="402bea2d-1f0c-4095-b537-bef7fda54a75" />
+    <UnitTestResult executionId="9a296eff-6c98-4dd2-9eeb-22be9cfbf001" testId="c926d146-d7d0-8afc-d7b0-891355e5e8aa" testName="Tempus.Api.Tests.RollenTests.TF_RR_01_Mitarbeit_FremdesJournalLesen_Wird403" computerName="JAMIRO" duration="00:00:00.0448026" startTime="2026-12-18T19:43:19.3197735+01:00" endTime="2026-12-18T19:43:19.3647415+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="9a296eff-6c98-4dd2-9eeb-22be9cfbf001" />
+    <UnitTestResult executionId="33058934-99e0-49c9-8a08-9be072f20b50" testId="919cc415-cbf5-e563-f4ce-2b4b2452d848" testName="Tempus.Api.Tests.FehleingabenTests.TF_FE_03_Buchung_UnbekanntesProjekt_WirdAbgelehnt" computerName="JAMIRO" duration="00:00:00.0298539" startTime="2026-12-18T19:43:21.6212561+01:00" endTime="2026-12-18T19:43:21.6512591+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="33058934-99e0-49c9-8a08-9be072f20b50" />
+    <UnitTestResult executionId="7cb23bf4-5865-4aa5-963b-9e4e973decd0" testId="e1630a67-2b2f-2c81-ec93-4a4378fe9026" testName="Tempus.Api.Tests.MonatsabschlussTests.TF_MA_04_WiederOeffnen_BuchungIstWiederMoeglich" computerName="JAMIRO" duration="00:00:00.0905063" startTime="2026-12-18T19:43:19.8231269+01:00" endTime="2026-12-18T19:43:19.9138980+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7cb23bf4-5865-4aa5-963b-9e4e973decd0" />
+    <UnitTestResult executionId="5aaa5efc-9473-4810-a776-6d09c3322b49" testId="d0b7b2c9-4cdb-4b51-51be-32d1da9d1780" testName="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;2026-11-21&quot;, von: &quot;&quot;, bis: &quot;13:00&quot;, pause: 0, meldung: &quot;Zeit bitte als HH:mm eingeben.&quot;)" computerName="JAMIRO" duration="00:00:00.0302524" startTime="2026-12-18T19:43:21.1994868+01:00" endTime="2026-12-18T19:43:21.2299878+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="5aaa5efc-9473-4810-a776-6d09c3322b49" />
+    <UnitTestResult executionId="50574407-33b5-4b99-ba49-069909ef9544" testId="96f854f4-c900-877b-2fd3-32accb5051ab" testName="Tempus.Api.Tests.AbrechnungTests.TF_AB_05_Abwesenheit_TagMitBuchung_WirdNichtBewilligt" computerName="JAMIRO" duration="00:00:00.0933044" startTime="2026-12-18T19:43:22.0785575+01:00" endTime="2026-12-18T19:43:22.1717428+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="50574407-33b5-4b99-ba49-069909ef9544" />
+    <UnitTestResult executionId="09c24398-fc77-43e1-9a06-dd798d06b52d" testId="6bd2a73f-7ed8-179b-3699-5ed9cbca49f0" testName="Tempus.Api.Tests.ZeiterfassungTests.TF_ZE_02_Erfassen_Buchung_IstNachNeuanmeldungNochVorhanden" computerName="JAMIRO" duration="00:00:00.0533389" startTime="2026-12-18T19:42:17.9035871+01:00" endTime="2026-12-18T19:42:17.9524094+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="09c24398-fc77-43e1-9a06-dd798d06b52d" />
+    <UnitTestResult executionId="177b84e6-8c6a-412d-9be1-9468de10bd88" testId="9f8e693c-8808-4b6d-79ba-63f339a57e3f" testName="Tempus.Api.Tests.MonatsabschlussTests.TF_MA_10_Aenderungsprotokoll_ZeigtVorgaengeMitPersonUndZeitpunkt" computerName="JAMIRO" duration="00:00:00.1199325" startTime="2026-12-18T19:43:19.6508337+01:00" endTime="2026-12-18T19:43:19.7710108+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="177b84e6-8c6a-412d-9be1-9468de10bd88" />
+    <UnitTestResult executionId="33a20715-5c4f-4210-b097-6cda8a8f1b1b" testId="6e4f46f4-27c4-121c-7f2d-ccb86bcbc5b4" testName="Tempus.Api.Tests.ZeiterfassungTests.TF_ZE_03_Korrigieren_Buchung_UebernimmtNeueWerte" computerName="JAMIRO" duration="00:00:00.0319910" startTime="2026-12-18T19:43:19.1766015+01:00" endTime="2026-12-18T19:43:19.2087467+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="33a20715-5c4f-4210-b097-6cda8a8f1b1b" />
+    <UnitTestResult executionId="e77d0280-b5ab-4bce-91d2-03fe581e4894" testId="c892bf7a-fe31-6ba0-eb62-f44d08adb14f" testName="Tempus.Api.Tests.RollenTests.TF_RR_11_Projekt_NurAdministrationLegtEindeutigesProjektAn" computerName="JAMIRO" duration="00:00:00.0496975" startTime="2026-12-18T19:43:19.5538979+01:00" endTime="2026-12-18T19:43:19.6034321+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="e77d0280-b5ab-4bce-91d2-03fe581e4894" />
+    <UnitTestResult executionId="03764f1f-dad5-443a-bafe-f46e2447c830" testId="12414347-e017-3683-d52c-144ce33f6a24" testName="Tempus.Api.Tests.MonatsabschlussTests.TF_MA_09_Reihenfolge_FruehereMonateZuerstAbschliessen_JuengstenZuerstOeffnen" computerName="JAMIRO" duration="00:00:00.0930753" startTime="2026-12-18T19:43:20.4507172+01:00" endTime="2026-12-18T19:43:20.5436374+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="03764f1f-dad5-443a-bafe-f46e2447c830" />
+    <UnitTestResult executionId="34b7ee5d-ca2a-4def-af97-10242a8f377f" testId="7a3b2225-fdf5-5365-5fe8-c272f059da7d" testName="Tempus.Api.Tests.LastTests.TF_LA_02_Morgenspitze_50PersonenGleichzeitig_OhneFehlerUndSchnellGenug" computerName="JAMIRO" duration="00:00:00.2459281" startTime="2026-12-18T19:43:20.5822855+01:00" endTime="2026-12-18T19:43:20.8281062+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="34b7ee5d-ca2a-4def-af97-10242a8f377f">
+      <Output>
+        <StdOut>Personen: 50, Gesamtdauer: 219 ms, Fehler: 0&#xD;
+Buchungen am 2026-11-14: vorher 0, nachher 0&#xD;
+  Anmeldung          n= 50  p50=   87 ms  p95=  112 ms  max=  116 ms&#xD;
+  Journal laden      n=100  p50=    3 ms  p95=   19 ms  max=   46 ms&#xD;
+  Buchung speichern  n= 50  p50=   33 ms  p95=   57 ms  max=   58 ms&#xD;
+  Auswertungen       n= 10  p50=   15 ms  p95=   54 ms  max=   54 ms</StdOut>
+      </Output>
+    </UnitTestResult>
+    <UnitTestResult executionId="7d30f15c-f657-419e-b600-ece9c82e09f5" testId="23300c53-9fb1-0279-6367-87472b07a44c" testName="Tempus.Api.Tests.MonatsabschlussTests.TF_MA_03_AbgeschlossenerMonat_AbwesenheitBeantragen_WirdAbgelehnt" computerName="JAMIRO" duration="00:00:00.0857147" startTime="2026-12-18T19:43:20.1861735+01:00" endTime="2026-12-18T19:43:20.2721044+01:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7d30f15c-f657-419e-b600-ece9c82e09f5" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="Tempus.Api.Tests.ZeiterfassungTests.TF_ZE_05_VeralteteBearbeitung_NachLoeschen_UeberschreibtKeineAndereBuchung" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="ded468e3-0e86-fe92-d045-932a059535f9">
+      <Execution id="6965f5e9-50d9-40d5-b372-d606605a49a5" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.ZeiterfassungTests" name="TF_ZE_05_VeralteteBearbeitung_NachLoeschen_UeberschreibtKeineAndereBuchung" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;2026-11-21&quot;, von: &quot;09:00&quot;, bis: &quot;11:00&quot;, pause: 0, meldung: &quot;Dieser Zeitraum überschneidet sich mit einer Buchu&quot;···)" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="a3497acd-987b-c001-e067-ceaf6dbbd1d6">
+      <Execution id="323220b7-3227-40b8-947c-66735bd39802" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.FehleingabenTests" name="TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.MonatsabschlussTests.TF_MA_03_AbgeschlossenerMonat_AbwesenheitBeantragen_WirdAbgelehnt" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="23300c53-9fb1-0279-6367-87472b07a44c">
+      <Execution id="7d30f15c-f657-419e-b600-ece9c82e09f5" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.MonatsabschlussTests" name="TF_MA_03_AbgeschlossenerMonat_AbwesenheitBeantragen_WirdAbgelehnt" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.MonatsabschlussTests.TF_MA_06_Abschliessen_MitOffenemAntrag_WirdAbgelehnt" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="f0ffa79e-3fcf-d6f1-6971-80050f9f142b">
+      <Execution id="57e35eed-133b-42fc-8ae0-561f57f85a89" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.MonatsabschlussTests" name="TF_MA_06_Abschliessen_MitOffenemAntrag_WirdAbgelehnt" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;2026-11-21&quot;, von: &quot;12:60&quot;, bis: &quot;13:00&quot;, pause: 0, meldung: &quot;Zeit bitte als HH:mm eingeben.&quot;)" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="27d51059-6340-668c-e3a8-438565e317e3">
+      <Execution id="dbdf8673-73c9-47ab-9161-fa03cefb6213" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.FehleingabenTests" name="TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.RollenTests.TF_RR_05_Projektleitung_SiehtNurEigenesProjekt" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="f587f3a5-1933-f7d9-cb0e-5b1fb77c0c55">
+      <Execution id="2fd8347b-dbbb-4907-b6bd-ae09c1485720" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.RollenTests" name="TF_RR_05_Projektleitung_SiehtNurEigenesProjekt" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.MonatsabschlussTests.TF_MA_05_DefinitivesLohnblatt_NurImAbgeschlossenenMonat_UndSperrtWiederOeffnen" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="bf8cd759-560c-bb3a-a37c-98f07067a25c">
+      <Execution id="cd425b99-0057-4113-a4de-de86588f4d3e" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.MonatsabschlussTests" name="TF_MA_05_DefinitivesLohnblatt_NurImAbgeschlossenenMonat_UndSperrtWiederOeffnen" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.ZeiterfassungTests.TF_ZE_01_Erfassen_GueltigeBuchung_WirdMitNettozeitGespeichert" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="0efe4bf8-cf56-e653-47e4-f1c973aa4dab">
+      <Execution id="e27a946b-88f8-4b28-9729-9998c8f38f4d" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.ZeiterfassungTests" name="TF_ZE_01_Erfassen_GueltigeBuchung_WirdMitNettozeitGespeichert" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;2026-11-21&quot;, von: &quot;07:00&quot;, bis: &quot;12:00&quot;, pause: 0, meldung: &quot;Dieser Zeitraum überschneidet sich mit einer Buchu&quot;···)" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="06b17ab5-f007-a1ca-1d5c-71c56dced341">
+      <Execution id="67ae5f76-fce6-43b0-9667-42e3eb1db1ad" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.FehleingabenTests" name="TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.RollenTests.TF_RR_04_Mitarbeit_MonatAbschliessen_Wird403" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="00521847-3ec1-4671-2954-4c05e451e55f">
+      <Execution id="1380241e-f6e5-4d34-86e1-7076dd4ea4dc" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.RollenTests" name="TF_RR_04_Mitarbeit_MonatAbschliessen_Wird403" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.FehleingabenTests.TF_FE_06_Buchung_NegativePause_MeldungNenntUrsache" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="a3ac608c-fd87-09a5-c432-aa24c6fe17e8">
+      <Execution id="4206bf6f-2b11-4d27-bf29-92aa1a70e290" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.FehleingabenTests" name="TF_FE_06_Buchung_NegativePause_MeldungNenntUrsache" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;2026-11-21&quot;, von: &quot;&quot;, bis: &quot;13:00&quot;, pause: 0, meldung: &quot;Zeit bitte als HH:mm eingeben.&quot;)" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="d0b7b2c9-4cdb-4b51-51be-32d1da9d1780">
+      <Execution id="5aaa5efc-9473-4810-a776-6d09c3322b49" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.FehleingabenTests" name="TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.MonatsabschlussTests.TF_MA_02_AbgeschlossenerMonat_BuchungAusOffenemMonatHineinverschieben_WirdAbgelehnt" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="8eea2379-cfc1-5947-a697-25f93b1e8a00">
+      <Execution id="7ca07225-3743-455f-b990-523b6b07fca6" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.MonatsabschlussTests" name="TF_MA_02_AbgeschlossenerMonat_BuchungAusOffenemMonatHineinverschieben_WirdAbgelehnt" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.RollenTests.TF_RR_03_Mitarbeit_Auswertungen_Wird403(pfad: &quot;api/hr/hours?month=2026-11&quot;)" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="539453c2-25e0-a146-546c-eaf5ff633eb6">
+      <Execution id="6e5835cd-ef51-4b52-925b-acc1d7625742" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.RollenTests" name="TF_RR_03_Mitarbeit_Auswertungen_Wird403" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.RollenTests.TF_RR_07_Leitung_StundenlisteHR_Wird403(rolle: Entwicklungsleitung)" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="6cf553d7-4691-d886-cfba-7ec6f97f517b">
+      <Execution id="00d8e42e-da86-4ea9-9506-e20c25434a5e" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.RollenTests" name="TF_RR_07_Leitung_StundenlisteHR_Wird403" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;MORGEN&quot;, von: &quot;08:00&quot;, bis: &quot;09:00&quot;, pause: 0, meldung: &quot;Arbeitstag liegt ausserhalb des zulässigen Zeitrau&quot;···)" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="7c387bcb-ecea-7362-fa57-7e47d805bcaa">
+      <Execution id="4d46749a-94eb-4f65-98e8-030af112953f" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.FehleingabenTests" name="TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.ZeiterfassungTests.TF_ZE_08_Nachtschicht_WirdAlsZweiTagesbuchungenErfasst" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="b113439a-f683-0c39-fde3-3a1e928e1a6c">
+      <Execution id="eb3b2fce-2e06-41a0-9ad4-2d4f966c9b69" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.ZeiterfassungTests" name="TF_ZE_08_Nachtschicht_WirdAlsZweiTagesbuchungenErfasst" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.MonatsabschlussTests.TF_MA_08_EigenenMonatAbschliessen_Wird403(rolle: HR)" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="c871131b-61de-014b-f9e5-c199c5effd54">
+      <Execution id="015c71ae-a355-4679-8edf-06f1ef28e9da" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.MonatsabschlussTests" name="TF_MA_08_EigenenMonatAbschliessen_Wird403" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;21.11.2026&quot;, von: &quot;08:00&quot;, bis: &quot;09:00&quot;, pause: 0, meldung: &quot;Bitte ein gültiges Datum zwischen 2000 und 2099 wä&quot;···)" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="861ac334-c348-d8d1-e185-5225516c1b40">
+      <Execution id="7df62a6b-0eae-4550-8ea6-0025ebd75190" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.FehleingabenTests" name="TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.ZeiterfassungTests.TF_ZE_07_Stempeluhr_NachEinerMinuteStoppen_ErzeugtBuchungAbStartzeit" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="fcc9566e-29b3-adb2-7d0a-b845f17e48c1">
+      <Execution id="7aca5613-6fe1-4dd8-8458-f2dc2361df22" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.ZeiterfassungTests" name="TF_ZE_07_Stempeluhr_NachEinerMinuteStoppen_ErzeugtBuchungAbStartzeit" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.FehleingabenTests.TF_FE_07_Anmeldung_FalschesPasswort_GibtNeutraleMeldung" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="d4a9933f-e3e5-eb44-93b6-6ee0a4429fa9">
+      <Execution id="efc117e7-6029-4548-8a9f-9a333b52aa0a" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.FehleingabenTests" name="TF_FE_07_Anmeldung_FalschesPasswort_GibtNeutraleMeldung" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;2026-02-30&quot;, von: &quot;08:00&quot;, bis: &quot;09:00&quot;, pause: 0, meldung: &quot;Bitte ein gültiges Datum zwischen 2000 und 2099 wä&quot;···)" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="df7efe15-5b80-7cb2-4555-1c154418b7e7">
+      <Execution id="48f69714-eb3a-45d4-98be-882ff4335160" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.FehleingabenTests" name="TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.RollenTests.TF_RR_02_Mitarbeit_FremdeBuchungAendernUndLoeschen_WirdAbgelehntUndDatenBleiben" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="970d6175-b677-b0bc-dc94-962a72d49f51">
+      <Execution id="80a30183-2071-4e5f-b545-50033f36fc64" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.RollenTests" name="TF_RR_02_Mitarbeit_FremdeBuchungAendernUndLoeschen_WirdAbgelehntUndDatenBleiben" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.FehleingabenTests.TF_FE_05_Buchung_KaputterJsonText_Wird400OhneDatenaenderung" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="a566e9de-55ca-5692-661f-db2d61d96c59">
+      <Execution id="402bea2d-1f0c-4095-b537-bef7fda54a75" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.FehleingabenTests" name="TF_FE_05_Buchung_KaputterJsonText_Wird400OhneDatenaenderung" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;2026-11-21&quot;, von: &quot;12:00&quot;, bis: &quot;14:00&quot;, pause: 120, meldung: &quot;Die Pause muss kürzer als die erfasste Zeit sein.&quot;)" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="da4cdeed-1ef7-feaa-14f6-b080aaf2e87d">
+      <Execution id="c755f334-8d37-4f29-8f1c-b74865d9a369" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.FehleingabenTests" name="TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.RollenTests.TF_RR_01_Mitarbeit_FremdesJournalLesen_Wird403" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="c926d146-d7d0-8afc-d7b0-891355e5e8aa">
+      <Execution id="9a296eff-6c98-4dd2-9eeb-22be9cfbf001" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.RollenTests" name="TF_RR_01_Mitarbeit_FremdesJournalLesen_Wird403" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.MonatsabschlussTests.TF_MA_08_EigenenMonatAbschliessen_Wird403(rolle: Mitarbeit)" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="be648a1d-02a4-1b90-8f2a-ba82cf54fd04">
+      <Execution id="b2740447-7468-4926-8af1-312ad5f54f98" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.MonatsabschlussTests" name="TF_MA_08_EigenenMonatAbschliessen_Wird403" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.RollenTests.TF_RR_09_HR_EigeneAbwesenheitBewilligen_Wird403" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="bf0bd6c6-ebd9-05dd-a1f0-c1b6cd57fe1a">
+      <Execution id="3233e203-33ae-44c5-af58-51ca9fdc33aa" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.RollenTests" name="TF_RR_09_HR_EigeneAbwesenheitBewilligen_Wird403" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;2026-11-21&quot;, von: &quot;14:00&quot;, bis: &quot;13:00&quot;, pause: 0, meldung: &quot;Das Ende muss am selben Tag nach dem Beginn liegen&quot;···)" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="42811d57-05e9-2f9e-c327-ce123270fff1">
+      <Execution id="867a7324-d826-43f6-abc0-a596c25d9eb4" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.FehleingabenTests" name="TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.AbrechnungTests.TF_AB_02_Teilzeit_PensumwechselImMonat_BerechnetSollUndSaldoRichtig" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="f89598a3-7854-ddc8-9667-2a291e862776">
+      <Execution id="9b327c45-f9ed-4ce5-a2ce-9f4fabe33ed9" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.AbrechnungTests" name="TF_AB_02_Teilzeit_PensumwechselImMonat_BerechnetSollUndSaldoRichtig" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.AbrechnungTests.TF_AB_01_Korrektur_VerschiebtStundenImProjektberichtUndSaldo" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="17b8a0e1-107d-25be-9437-641d8e44edb2">
+      <Execution id="eec58a7b-260f-4c04-a1d4-ecaec061e5e1" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.AbrechnungTests" name="TF_AB_01_Korrektur_VerschiebtStundenImProjektberichtUndSaldo" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.LastTests.TF_LA_01_Wettlauf_20GleicheBuchungenGleichzeitig_GenauEineWirdGespeichert" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="3b9960ea-c3ed-6ee3-19f5-9be7466f1547">
+      <Execution id="9aee19a8-8817-4288-85d2-9820be6391a9" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.LastTests" name="TF_LA_01_Wettlauf_20GleicheBuchungenGleichzeitig_GenauEineWirdGespeichert" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.ZeiterfassungTests.TF_ZE_03_Korrigieren_Buchung_UebernimmtNeueWerte" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="6e4f46f4-27c4-121c-7f2d-ccb86bcbc5b4">
+      <Execution id="33a20715-5c4f-4210-b097-6cda8a8f1b1b" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.ZeiterfassungTests" name="TF_ZE_03_Korrigieren_Buchung_UebernimmtNeueWerte" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.RollenTests.TF_RR_03_Mitarbeit_Auswertungen_Wird403(pfad: &quot;api/hr/slip/1?month=2026-11&quot;)" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="e3d0fcad-fb32-2974-e758-dd9106b805b1">
+      <Execution id="52579a2a-045e-4247-b038-7a3584d80323" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.RollenTests" name="TF_RR_03_Mitarbeit_Auswertungen_Wird403" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.ZeiterfassungTests.TF_ZE_06_Stempeluhr_StartenUndVerwerfen_ErzeugtKeineBuchung" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="712cdf98-6a2a-d4b9-81a5-89cee563f8a4">
+      <Execution id="e4450c48-9e42-4472-92ca-8f75d3cf90c9" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.ZeiterfassungTests" name="TF_ZE_06_Stempeluhr_StartenUndVerwerfen_ErzeugtKeineBuchung" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.MonatsabschlussTests.TF_MA_10_Aenderungsprotokoll_ZeigtVorgaengeMitPersonUndZeitpunkt" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="9f8e693c-8808-4b6d-79ba-63f339a57e3f">
+      <Execution id="177b84e6-8c6a-412d-9be1-9468de10bd88" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.MonatsabschlussTests" name="TF_MA_10_Aenderungsprotokoll_ZeigtVorgaengeMitPersonUndZeitpunkt" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.ZeiterfassungTests.TF_ZE_04_Loeschen_Buchung_IstDanachNichtMehrVorhanden" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="f381a34a-5032-b461-f967-e211bf05dc65">
+      <Execution id="9f334dd1-7443-4b20-babd-793fd4bd31eb" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.ZeiterfassungTests" name="TF_ZE_04_Loeschen_Buchung_IstDanachNichtMehrVorhanden" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.MonatsabschlussTests.TF_MA_09_Reihenfolge_FruehereMonateZuerstAbschliessen_JuengstenZuerstOeffnen" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="12414347-e017-3683-d52c-144ce33f6a24">
+      <Execution id="03764f1f-dad5-443a-bafe-f46e2447c830" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.MonatsabschlussTests" name="TF_MA_09_Reihenfolge_FruehereMonateZuerstAbschliessen_JuengstenZuerstOeffnen" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.AbrechnungTests.TF_AB_03_Abwesenheiten_ErgebenGutschriftSaldoUndLohn" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="696d9c56-8c5c-31c4-7a21-3cfbbf95a80f">
+      <Execution id="f734ef63-3b7e-4060-aef0-68c5ff36b797" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.AbrechnungTests" name="TF_AB_03_Abwesenheiten_ErgebenGutschriftSaldoUndLohn" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;2026-09-30&quot;, von: &quot;08:00&quot;, bis: &quot;09:00&quot;, pause: 0, meldung: &quot;Arbeitstag liegt ausserhalb des zulässigen Zeitrau&quot;···)" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="a1a68019-507d-547c-ef75-aa201f657165">
+      <Execution id="948493d7-2ecb-4efe-bdd0-67ee14bbbd42" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.FehleingabenTests" name="TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.FehleingabenTests.TF_FE_03_Buchung_UnbekanntesProjekt_WirdAbgelehnt" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="919cc415-cbf5-e563-f4ce-2b4b2452d848">
+      <Execution id="33058934-99e0-49c9-8a08-9be072f20b50" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.FehleingabenTests" name="TF_FE_03_Buchung_UnbekanntesProjekt_WirdAbgelehnt" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;2026-11-21&quot;, von: &quot;24:00&quot;, bis: &quot;24:00&quot;, pause: 0, meldung: &quot;Zeit bitte als HH:mm eingeben.&quot;)" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="abbf133d-b9b4-9a47-d040-31332340ac03">
+      <Execution id="25a47daa-3d5f-49d6-9b08-d6c24103197f" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.FehleingabenTests" name="TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.LastTests.TF_LA_02_Morgenspitze_50PersonenGleichzeitig_OhneFehlerUndSchnellGenug" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="7a3b2225-fdf5-5365-5fe8-c272f059da7d">
+      <Execution id="34b7ee5d-ca2a-4def-af97-10242a8f377f" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.LastTests" name="TF_LA_02_Morgenspitze_50PersonenGleichzeitig_OhneFehlerUndSchnellGenug" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.MonatsabschlussTests.TF_MA_07_Abschliessen_LaufenderMonat_WirdAbgelehnt" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="677b6bbe-c931-71ba-124a-563d99949ba1">
+      <Execution id="d80fc029-43f5-43d3-8807-59208759026c" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.MonatsabschlussTests" name="TF_MA_07_Abschliessen_LaufenderMonat_WirdAbgelehnt" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.ZeiterfassungTests.TF_ZE_02_Erfassen_Buchung_IstNachNeuanmeldungNochVorhanden" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="6bd2a73f-7ed8-179b-3699-5ed9cbca49f0">
+      <Execution id="09c24398-fc77-43e1-9a06-dd798d06b52d" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.ZeiterfassungTests" name="TF_ZE_02_Erfassen_Buchung_IstNachNeuanmeldungNochVorhanden" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.RollenTests.TF_RR_08_HR_ProjektberichtUndKontoAnlegen_Wird403" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="a5c9f948-d7fc-399a-4aea-de209115581f">
+      <Execution id="154f98ca-8572-404b-943f-1fb28c203244" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.RollenTests" name="TF_RR_08_HR_ProjektberichtUndKontoAnlegen_Wird403" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.MonatsabschlussTests.TF_MA_01_AbgeschlossenerMonat_BuchungErfassenAendernLoeschen_WirdAbgelehnt" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="ccd95895-f92c-5411-6252-8d89bbcc6a0d">
+      <Execution id="d0fe46e4-4210-4d04-a78c-e763ebbc8c47" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.MonatsabschlussTests" name="TF_MA_01_AbgeschlossenerMonat_BuchungErfassenAendernLoeschen_WirdAbgelehnt" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.RollenTests.TF_RR_06_Entwicklungsleitung_SiehtAlleProjekte" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="d9edbe33-bc5a-a88e-36b3-6b6eaab976f5">
+      <Execution id="7cc7c2e7-92db-4eb9-8a29-1d0db4564281" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.RollenTests" name="TF_RR_06_Entwicklungsleitung_SiehtAlleProjekte" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;2026-11-21&quot;, von: &quot;8:00&quot;, bis: &quot;09:00&quot;, pause: 0, meldung: &quot;Zeit bitte als HH:mm eingeben.&quot;)" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="4b6ec91c-6ded-c270-8224-f3a5b9bef5f4">
+      <Execution id="16ccc020-2fd3-4f29-b9db-bbc3e4e20842" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.FehleingabenTests" name="TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.FehleingabenTests.TF_FE_04_Buchung_DirektAnschliessend_IstKeineUeberschneidung" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="087dffd3-cf5c-a35a-248c-6595b1881dcf">
+      <Execution id="90197ed5-28ac-4c9b-9405-e5737e92750a" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.FehleingabenTests" name="TF_FE_04_Buchung_DirektAnschliessend_IstKeineUeberschneidung" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.RollenTests.TF_RR_10_HR_EigenesLohnblattBearbeiten_Wird403" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="258922a9-a10e-8eab-8863-d1e1c0fdf27f">
+      <Execution id="84b0d2e8-5f4c-4447-a3e8-8940e9f6cce5" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.RollenTests" name="TF_RR_10_HR_EigenesLohnblattBearbeiten_Wird403" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.AbrechnungTests.TF_AB_06_Buchung_AnBewilligtemFerientag_WirdAbgelehnt" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="463019d7-adb3-3f59-83f1-ef8b51c815c1">
+      <Execution id="5868f3a6-9adb-40a7-875c-ece2992bdc4f" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.AbrechnungTests" name="TF_AB_06_Buchung_AnBewilligtemFerientag_WirdAbgelehnt" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.RollenTests.TF_RR_03_Mitarbeit_Auswertungen_Wird403(pfad: &quot;api/project-report?month=2026-11&quot;)" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="1d7066c5-10f2-14b2-017c-6a5dd2b24aff">
+      <Execution id="c16b5a97-2686-4260-a159-14d1027071c7" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.RollenTests" name="TF_RR_03_Mitarbeit_Auswertungen_Wird403" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.FehleingabenTests.TF_FE_02_Buchung_NotizMit301Zeichen_WirdAbgelehnt_300Zeichen_Angenommen" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="6eca90f7-060c-6011-942a-7c0227571cb3">
+      <Execution id="2e546c18-494a-4aac-a45c-f1f8515c6806" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.FehleingabenTests" name="TF_FE_02_Buchung_NotizMit301Zeichen_WirdAbgelehnt_300Zeichen_Angenommen" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.FehleingabenTests.TF_FE_08_Anmeldung_Nach10Fehlversuchen_WirdGesperrt" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="dcb1f4ee-a92e-8aca-effd-fe1fb14cc718">
+      <Execution id="9752fa81-8926-41cd-b2ce-81d4c0202f41" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.FehleingabenTests" name="TF_FE_08_Anmeldung_Nach10Fehlversuchen_WirdGesperrt" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.AbrechnungTests.TF_AB_05_Abwesenheit_TagMitBuchung_WirdNichtBewilligt" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="96f854f4-c900-877b-2fd3-32accb5051ab">
+      <Execution id="50574407-33b5-4b99-ba49-069909ef9544" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.AbrechnungTests" name="TF_AB_05_Abwesenheit_TagMitBuchung_WirdNichtBewilligt" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;HEUTE&quot;, von: &quot;00:00&quot;, bis: &quot;24:00&quot;, pause: 0, meldung: &quot;Das Ende liegt in der Zukunft.&quot;)" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="4990cb21-5e41-6faa-1f68-dbfbf8b1b85e">
+      <Execution id="571ebfb0-95a4-4d15-9438-6bfcfcf7e628" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.FehleingabenTests" name="TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.FehleingabenTests.TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt(tag: &quot;2026-11-21&quot;, von: &quot;14:00&quot;, bis: &quot;14:00&quot;, pause: 0, meldung: &quot;Das Ende muss am selben Tag nach dem Beginn liegen&quot;···)" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="608cabc2-f901-fe6b-3da9-f841c00e00f3">
+      <Execution id="3d91d181-5698-4b88-b3d0-838a181cea04" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.FehleingabenTests" name="TF_FE_01_Buchung_UngueltigeEingabe_WirdMitMeldungAbgelehnt" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.RollenTests.TF_RR_11_Projekt_NurAdministrationLegtEindeutigesProjektAn" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="c892bf7a-fe31-6ba0-eb62-f44d08adb14f">
+      <Execution id="e77d0280-b5ab-4bce-91d2-03fe581e4894" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.RollenTests" name="TF_RR_11_Projekt_NurAdministrationLegtEindeutigesProjektAn" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.MonatsabschlussTests.TF_MA_04_WiederOeffnen_BuchungIstWiederMoeglich" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="e1630a67-2b2f-2c81-ec93-4a4378fe9026">
+      <Execution id="7cb23bf4-5865-4aa5-963b-9e4e973decd0" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.MonatsabschlussTests" name="TF_MA_04_WiederOeffnen_BuchungIstWiederMoeglich" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.RollenTests.TF_RR_07_Leitung_StundenlisteHR_Wird403(rolle: PL_Kundenportal)" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="38e3d827-4969-acaf-c35d-b87f931836c3">
+      <Execution id="4bb914ad-1d9d-4c85-94a2-956bcce477f3" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.RollenTests" name="TF_RR_07_Leitung_StundenlisteHR_Wird403" />
+    </UnitTest>
+    <UnitTest name="Tempus.Api.Tests.AbrechnungTests.TF_AB_04_AbnahmebeispielF21_Lohnblatt_Ergibt225Franken" storage="c:\users\schule\tempus\tests\tempus.api.tests\bin\debug\net10.0\tempus.api.tests.dll" id="414a8984-d6d9-419f-3662-4b1d4f00c640">
+      <Execution id="da59abe5-e6e8-42ec-885b-8bc6776be94f" />
+      <TestMethod codeBase="C:\Users\schule\tempus\Tests\Tempus.Api.Tests\bin\Debug\net10.0\Tempus.Api.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner3/netcore/" className="Tempus.Api.Tests.AbrechnungTests" name="TF_AB_04_AbnahmebeispielF21_Lohnblatt_Ergibt225Franken" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="fcc9566e-29b3-adb2-7d0a-b845f17e48c1" executionId="7aca5613-6fe1-4dd8-8458-f2dc2361df22" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f0ffa79e-3fcf-d6f1-6971-80050f9f142b" executionId="57e35eed-133b-42fc-8ae0-561f57f85a89" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="696d9c56-8c5c-31c4-7a21-3cfbbf95a80f" executionId="f734ef63-3b7e-4060-aef0-68c5ff36b797" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="1d7066c5-10f2-14b2-017c-6a5dd2b24aff" executionId="c16b5a97-2686-4260-a159-14d1027071c7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6eca90f7-060c-6011-942a-7c0227571cb3" executionId="2e546c18-494a-4aac-a45c-f1f8515c6806" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="087dffd3-cf5c-a35a-248c-6595b1881dcf" executionId="90197ed5-28ac-4c9b-9405-e5737e92750a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="38e3d827-4969-acaf-c35d-b87f931836c3" executionId="4bb914ad-1d9d-4c85-94a2-956bcce477f3" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ded468e3-0e86-fe92-d045-932a059535f9" executionId="6965f5e9-50d9-40d5-b372-d606605a49a5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="414a8984-d6d9-419f-3662-4b1d4f00c640" executionId="da59abe5-e6e8-42ec-885b-8bc6776be94f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="df7efe15-5b80-7cb2-4555-1c154418b7e7" executionId="48f69714-eb3a-45d4-98be-882ff4335160" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="539453c2-25e0-a146-546c-eaf5ff633eb6" executionId="6e5835cd-ef51-4b52-925b-acc1d7625742" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bf8cd759-560c-bb3a-a37c-98f07067a25c" executionId="cd425b99-0057-4113-a4de-de86588f4d3e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c871131b-61de-014b-f9e5-c199c5effd54" executionId="015c71ae-a355-4679-8edf-06f1ef28e9da" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="677b6bbe-c931-71ba-124a-563d99949ba1" executionId="d80fc029-43f5-43d3-8807-59208759026c" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f587f3a5-1933-f7d9-cb0e-5b1fb77c0c55" executionId="2fd8347b-dbbb-4907-b6bd-ae09c1485720" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="3b9960ea-c3ed-6ee3-19f5-9be7466f1547" executionId="9aee19a8-8817-4288-85d2-9820be6391a9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="00521847-3ec1-4671-2954-4c05e451e55f" executionId="1380241e-f6e5-4d34-86e1-7076dd4ea4dc" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="712cdf98-6a2a-d4b9-81a5-89cee563f8a4" executionId="e4450c48-9e42-4472-92ca-8f75d3cf90c9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="be648a1d-02a4-1b90-8f2a-ba82cf54fd04" executionId="b2740447-7468-4926-8af1-312ad5f54f98" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d9edbe33-bc5a-a88e-36b3-6b6eaab976f5" executionId="7cc7c2e7-92db-4eb9-8a29-1d0db4564281" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a3ac608c-fd87-09a5-c432-aa24c6fe17e8" executionId="4206bf6f-2b11-4d27-bf29-92aa1a70e290" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f89598a3-7854-ddc8-9667-2a291e862776" executionId="9b327c45-f9ed-4ce5-a2ce-9f4fabe33ed9" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="27d51059-6340-668c-e3a8-438565e317e3" executionId="dbdf8673-73c9-47ab-9161-fa03cefb6213" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4990cb21-5e41-6faa-1f68-dbfbf8b1b85e" executionId="571ebfb0-95a4-4d15-9438-6bfcfcf7e628" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6cf553d7-4691-d886-cfba-7ec6f97f517b" executionId="00d8e42e-da86-4ea9-9506-e20c25434a5e" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e3d0fcad-fb32-2974-e758-dd9106b805b1" executionId="52579a2a-045e-4247-b038-7a3584d80323" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="4b6ec91c-6ded-c270-8224-f3a5b9bef5f4" executionId="16ccc020-2fd3-4f29-b9db-bbc3e4e20842" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="463019d7-adb3-3f59-83f1-ef8b51c815c1" executionId="5868f3a6-9adb-40a7-875c-ece2992bdc4f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a5c9f948-d7fc-399a-4aea-de209115581f" executionId="154f98ca-8572-404b-943f-1fb28c203244" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="42811d57-05e9-2f9e-c327-ce123270fff1" executionId="867a7324-d826-43f6-abc0-a596c25d9eb4" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="608cabc2-f901-fe6b-3da9-f841c00e00f3" executionId="3d91d181-5698-4b88-b3d0-838a181cea04" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="f381a34a-5032-b461-f967-e211bf05dc65" executionId="9f334dd1-7443-4b20-babd-793fd4bd31eb" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="0efe4bf8-cf56-e653-47e4-f1c973aa4dab" executionId="e27a946b-88f8-4b28-9729-9998c8f38f4d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="8eea2379-cfc1-5947-a697-25f93b1e8a00" executionId="7ca07225-3743-455f-b990-523b6b07fca6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="17b8a0e1-107d-25be-9437-641d8e44edb2" executionId="eec58a7b-260f-4c04-a1d4-ecaec061e5e1" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="abbf133d-b9b4-9a47-d040-31332340ac03" executionId="25a47daa-3d5f-49d6-9b08-d6c24103197f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="da4cdeed-1ef7-feaa-14f6-b080aaf2e87d" executionId="c755f334-8d37-4f29-8f1c-b74865d9a369" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="258922a9-a10e-8eab-8863-d1e1c0fdf27f" executionId="84b0d2e8-5f4c-4447-a3e8-8940e9f6cce5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a1a68019-507d-547c-ef75-aa201f657165" executionId="948493d7-2ecb-4efe-bdd0-67ee14bbbd42" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="970d6175-b677-b0bc-dc94-962a72d49f51" executionId="80a30183-2071-4e5f-b545-50033f36fc64" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="dcb1f4ee-a92e-8aca-effd-fe1fb14cc718" executionId="9752fa81-8926-41cd-b2ce-81d4c0202f41" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="b113439a-f683-0c39-fde3-3a1e928e1a6c" executionId="eb3b2fce-2e06-41a0-9ad4-2d4f966c9b69" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d4a9933f-e3e5-eb44-93b6-6ee0a4429fa9" executionId="efc117e7-6029-4548-8a9f-9a333b52aa0a" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="861ac334-c348-d8d1-e185-5225516c1b40" executionId="7df62a6b-0eae-4550-8ea6-0025ebd75190" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="ccd95895-f92c-5411-6252-8d89bbcc6a0d" executionId="d0fe46e4-4210-4d04-a78c-e763ebbc8c47" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7c387bcb-ecea-7362-fa57-7e47d805bcaa" executionId="4d46749a-94eb-4f65-98e8-030af112953f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="06b17ab5-f007-a1ca-1d5c-71c56dced341" executionId="67ae5f76-fce6-43b0-9667-42e3eb1db1ad" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a3497acd-987b-c001-e067-ceaf6dbbd1d6" executionId="323220b7-3227-40b8-947c-66735bd39802" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="bf0bd6c6-ebd9-05dd-a1f0-c1b6cd57fe1a" executionId="3233e203-33ae-44c5-af58-51ca9fdc33aa" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="a566e9de-55ca-5692-661f-db2d61d96c59" executionId="402bea2d-1f0c-4095-b537-bef7fda54a75" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c926d146-d7d0-8afc-d7b0-891355e5e8aa" executionId="9a296eff-6c98-4dd2-9eeb-22be9cfbf001" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="919cc415-cbf5-e563-f4ce-2b4b2452d848" executionId="33058934-99e0-49c9-8a08-9be072f20b50" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="e1630a67-2b2f-2c81-ec93-4a4378fe9026" executionId="7cb23bf4-5865-4aa5-963b-9e4e973decd0" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="d0b7b2c9-4cdb-4b51-51be-32d1da9d1780" executionId="5aaa5efc-9473-4810-a776-6d09c3322b49" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="96f854f4-c900-877b-2fd3-32accb5051ab" executionId="50574407-33b5-4b99-ba49-069909ef9544" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6bd2a73f-7ed8-179b-3699-5ed9cbca49f0" executionId="09c24398-fc77-43e1-9a06-dd798d06b52d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="9f8e693c-8808-4b6d-79ba-63f339a57e3f" executionId="177b84e6-8c6a-412d-9be1-9468de10bd88" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="6e4f46f4-27c4-121c-7f2d-ccb86bcbc5b4" executionId="33a20715-5c4f-4210-b097-6cda8a8f1b1b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="c892bf7a-fe31-6ba0-eb62-f44d08adb14f" executionId="e77d0280-b5ab-4bce-91d2-03fe581e4894" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="12414347-e017-3683-d52c-144ce33f6a24" executionId="03764f1f-dad5-443a-bafe-f46e2447c830" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="7a3b2225-fdf5-5365-5fe8-c272f059da7d" executionId="34b7ee5d-ca2a-4def-af97-10242a8f377f" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="23300c53-9fb1-0279-6367-87472b07a44c" executionId="7d30f15c-f657-419e-b600-ece9c82e09f5" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="Ergebnisse nicht in einer Liste" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="Alle geladenen Ergebnisse" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Failed">
+    <Counters total="62" executed="62" passed="59" failed="3" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v3.1.4+50e68bbb8b (64-bit .NET 10.0.16)&#xD;
+[xUnit.net 00:00:01.35]   Discovering: Tempus.Api.Tests&#xD;
+[xUnit.net 00:00:01.56]   Discovered:  Tempus.Api.Tests&#xD;
+[xUnit.net 00:00:01.59]   Starting:    Tempus.Api.Tests&#xD;
+[xUnit.net 00:00:03.40]       Assert.Equal() Failure: Strings differ&#xD;
+[xUnit.net 00:00:03.40]                          ↓ (pos 8)&#xD;
+[xUnit.net 00:00:03.40]       Expected: "Buchung B"&#xD;
+[xUnit.net 00:00:03.40]       Actual:   "Buchung A geändert"&#xD;
+[xUnit.net 00:00:03.40]                          ↑ (pos 8)&#xD;
+[xUnit.net 00:00:03.40]       Stack Trace:&#xD;
+[xUnit.net 00:00:03.40]         C:\Users\schule\tempus\Tests\Tempus.Api.Tests\ZeiterfassungTests.cs(124,0): at Tempus.Api.Tests.ZeiterfassungTests.TF_ZE_05_VeralteteBearbeitung_NachLoeschen_UeberschreibtKeineAndereBuchung()&#xD;
+[xUnit.net 00:00:03.40]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:01:05.05]       Assert.Equal() Failure: Values differ&#xD;
+[xUnit.net 00:01:05.05]       Expected: Forbidden&#xD;
+[xUnit.net 00:01:05.05]       Actual:   NoContent&#xD;
+[xUnit.net 00:01:05.05]       Stack Trace:&#xD;
+[xUnit.net 00:01:05.05]         C:\Users\schule\tempus\Tests\Tempus.Api.Tests\RollenTests.cs(163,0): at Tempus.Api.Tests.RollenTests.TF_RR_10_HR_EigenesLohnblattBearbeiten_Wird403()&#xD;
+[xUnit.net 00:01:05.05]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:01:07.10]       Assert.NotEqual() Failure: Strings are equal&#xD;
+[xUnit.net 00:01:07.10]       Expected: Not "Die Pause muss kürzer als die erfasste Zeit sein."&#xD;
+[xUnit.net 00:01:07.10]       Actual:       "Die Pause muss kürzer als die erfasste Zeit sein."&#xD;
+[xUnit.net 00:01:07.10]       Stack Trace:&#xD;
+[xUnit.net 00:01:07.10]         C:\Users\schule\tempus\Tests\Tempus.Api.Tests\FehleingabenTests.cs(130,0): at Tempus.Api.Tests.FehleingabenTests.TF_FE_06_Buchung_NegativePause_MeldungNenntUrsache()&#xD;
+[xUnit.net 00:01:07.10]         --- End of stack trace from previous location ---&#xD;
+[xUnit.net 00:01:07.90]   Finished:    Tempus.Api.Tests&#xD;
+</StdOut>
+    </Output>
+    <RunInfos>
+      <RunInfo computerName="JAMIRO" outcome="Error" timestamp="2026-12-18T19:42:17.9013355+01:00">
+        <Text>[xUnit.net 00:00:03.40]     Tempus.Api.Tests.ZeiterfassungTests.TF_ZE_05_VeralteteBearbeitung_NachLoeschen_UeberschreibtKeineAndereBuchung [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="JAMIRO" outcome="Error" timestamp="2026-12-18T19:43:19.5538546+01:00">
+        <Text>[xUnit.net 00:01:05.05]     Tempus.Api.Tests.RollenTests.TF_RR_10_HR_EigenesLohnblattBearbeiten_Wird403 [FAIL]</Text>
+      </RunInfo>
+      <RunInfo computerName="JAMIRO" outcome="Error" timestamp="2026-12-18T19:43:21.6000138+01:00">
+        <Text>[xUnit.net 00:01:07.10]     Tempus.Api.Tests.FehleingabenTests.TF_FE_06_Buchung_NegativePause_MeldungNenntUrsache [FAIL]</Text>
+      </RunInfo>
+    </RunInfos>
+  </ResultSummary>
+</TestRun>

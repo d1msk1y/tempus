@@ -9,7 +9,7 @@ Zwei Testprojekte (xUnit, .NET 10):
 | `Tempus.Core.Tests` | Komponententests: Nettozeit, Zeit-/Datumsformat, Tagesberechnung bei Abwesenheiten, Lohnberechnung inkl. Rundung (Grenzwerte, Äquivalenzklassen, Entscheidungstabelle) | nein |
 | `Tempus.Api.Tests` | Schnittstellentests über HTTP: Zeiterfassung inkl. Stempeluhr, Abrechnung, Monatsabschluss, Rollenrechte, Fehleingaben, gleichzeitige Nutzung | ja (lokal oder Testserver) |
 
-Die Testfall-IDs in den Methodennamen (z. B. `TF_AB_03`) sind dieselben wie in `01_Testkonzept.md` und `02_Testfaelle.md`. Massgebend ist `02_Testfaelle.md`.
+Die Testfall-IDs in den Methodennamen (z. B. `TF_AB_03`) sind dieselben wie im Testkonzept ([Endabgabe](../Abgabe/M450_Endabgabe_INA3b_Gruppe4.pdf), Kap. 3) und in `02_Testfaelle.md`. Massgebend ist `02_Testfaelle.md`.
 
 ## Voraussetzungen
 

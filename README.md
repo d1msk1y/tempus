@@ -1,5 +1,7 @@
 # Tempus · Zeiterfassung
 
+> **Abgabe Gruppe 4 (INA3b):** Alle Dokumente, Tests und Ergebnisse sind in [ABGABE_Gruppe4.md](ABGABE_Gruppe4.md) aufgeführt.
+
 C#-Anwendung für das gemeinsame Testprojekt M450/M306. Tempus umfasst Arbeitszeit und Stempeluhr, datierte Teilzeitpensen, Gleitzeitkonten und Abwesenheiten. Das Personalbüro kann Monatsauswertungen exportieren und einfache Lohnblätter in CHF erstellen. Die Oberfläche läuft im Browser auf dem eigenen Rechner. SQLite speichert die Daten lokal.
 
 ## Start mit Visual Studio oder der Konsole
